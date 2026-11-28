@@ -1,0 +1,611 @@
+{
+ "dt": {
+  "name": "dt",
+  "value": 0.01,
+  "label": "ASSUME",
+  "source": "",
+  "note": "model time step (s)"
+ },
+ "rec_every": {
+  "name": "rec_every",
+  "value": 10,
+  "label": "ASSUME",
+  "source": "",
+  "note": "record every 10 steps (0.1 s)"
+ },
+ "theta_lo_hz": {
+  "name": "theta_lo_hz",
+  "value": 4.0,
+  "label": "DIRECT",
+  "source": "WIKI_THETA",
+  "note": "human EEG theta band is 4-7 Hz"
+ },
+ "theta_hi_hz": {
+  "name": "theta_hi_hz",
+  "value": 7.0,
+  "label": "DIRECT",
+  "source": "WIKI_THETA",
+  "note": ""
+ },
+ "omega_mean_hz": {
+  "name": "omega_mean_hz",
+  "value": 5.5,
+  "label": "DERIVED",
+  "source": "WIKI_THETA",
+  "note": "midpoint of 4-7 Hz"
+ },
+ "omega_sd_hz": {
+  "name": "omega_sd_hz",
+  "value": 0.75,
+  "label": "DERIVED",
+  "source": "WIKI_THETA",
+  "note": "(7-4)/4 so ~95% of agents sit inside 4-7 Hz"
+ },
+ "Kc_rad_s": {
+  "name": "Kc_rad_s",
+  "value": 7.519884823893,
+  "label": "DERIVED",
+  "source": "WIKI_KURAMOTO",
+  "note": "Kuramoto critical coupling K_c=2/(pi g(0)) for a Gaussian natural-frequency density, sd=2*pi*0.75 rad/s"
+ },
+ "K_loc_over_Kc": {
+  "name": "K_loc_over_Kc",
+  "value": 1.35,
+  "label": "ASSUME",
+  "source": "",
+  "note": "within-region coupling scale; effective K = K_loc*(0.2+1.5*regional_activity)"
+ },
+ "K_string_rad_s": {
+  "name": "K_string_rad_s",
+  "value": 1.3,
+  "label": "ASSUME",
+  "source": "",
+  "note": "between-region phase pull carried by one string at base weight"
+ },
+ "phase_noise": {
+  "name": "phase_noise",
+  "value": 3.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "rad/sqrt(s) phase diffusion"
+ },
+ "tau_a": {
+  "name": "tau_a",
+  "value": 0.02,
+  "label": "ASSUME",
+  "source": "",
+  "note": "activity time constant (s)"
+ },
+ "sig_gain": {
+  "name": "sig_gain",
+  "value": 8.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "sigmoid slope; scaled by the Na-channel-availability knob"
+ },
+ "sig_theta": {
+  "name": "sig_theta",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "",
+  "note": "sigmoid midpoint"
+ },
+ "E0": {
+  "name": "E0",
+  "value": 0.235,
+  "label": "ASSUME",
+  "source": "",
+  "note": "baseline drive -> bistable low(~0.2)/high(~0.88) activity branches"
+ },
+ "W_glu": {
+  "name": "W_glu",
+  "value": 1.9,
+  "label": "ASSUME",
+  "source": "OCW_901_DECL,WIKI_NMDA",
+  "note": "recurrent glutamatergic gain (AMPA+NMDA); glutamate is the dominant excitatory transmitter"
+ },
+ "W_gabaA": {
+  "name": "W_gabaA",
+  "value": 1.0,
+  "label": "ASSUME",
+  "source": "WIKI_GABAA,OCW_HST151_ANTICONV",
+  "note": "fast GABA-A inhibition gain"
+ },
+ "W_gabaB": {
+  "name": "W_gabaB",
+  "value": 0.3,
+  "label": "ASSUME",
+  "source": "WIKI_GABAB",
+  "note": "slow GABA-B inhibition gain"
+ },
+ "tau_glu": {
+  "name": "tau_glu",
+  "value": 0.05,
+  "label": "ASSUME",
+  "source": "",
+  "note": "s"
+ },
+ "tau_gabaA": {
+  "name": "tau_gabaA",
+  "value": 0.1,
+  "label": "ASSUME",
+  "source": "",
+  "note": "s"
+ },
+ "tau_gabaB": {
+  "name": "tau_gabaB",
+  "value": 0.6,
+  "label": "ASSUME",
+  "source": "",
+  "note": "s"
+ },
+ "nmda_mg_half": {
+  "name": "nmda_mg_half",
+  "value": 0.45,
+  "label": "ASSUME",
+  "source": "WIKI_NMDA",
+  "note": "Mg2+ block relieved by depolarisation: NMDA gate = sigmoid((A-0.45)/0.08)"
+ },
+ "nmda_extra": {
+  "name": "nmda_extra",
+  "value": 0.25,
+  "label": "ASSUME",
+  "source": "WIKI_NMDA",
+  "note": "extra recurrent gain once the NMDA gate opens (regenerative)"
+ },
+ "agent_E_sd": {
+  "name": "agent_E_sd",
+  "value": 0.03,
+  "label": "ASSUME",
+  "source": "",
+  "note": "fixed per-agent drive heterogeneity"
+ },
+ "agent_noise": {
+  "name": "agent_noise",
+  "value": 0.16,
+  "label": "ASSUME",
+  "source": "",
+  "note": "input white-noise sd"
+ },
+ "region_ou_sd": {
+  "name": "region_ou_sd",
+  "value": 0.06,
+  "label": "ASSUME",
+  "source": "",
+  "note": "slow regional input drift (OU, tau 0.3 s)"
+ },
+ "tau_z": {
+  "name": "tau_z",
+  "value": 12.0,
+  "label": "ASSUME",
+  "source": "CHBMIT_DUR",
+  "note": "slow adaptation/permittivity time constant (s); chosen so ictal episodes land in the CHB-MIT seizure-duration range"
+ },
+ "c_z": {
+  "name": "c_z",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "",
+  "note": "adaptation gain (ends episodes)"
+ },
+ "W_string_act": {
+  "name": "W_string_act",
+  "value": 0.1,
+  "label": "ASSUME",
+  "source": "",
+  "note": "activity coupling carried by one string at base weight"
+ },
+ "ephaptic_gain": {
+  "name": "ephaptic_gain",
+  "value": 0.05,
+  "label": "ASSUME",
+  "source": "WIKI_EPHAPTIC",
+  "note": "local 3D field (volume-conduction/ephaptic) coupling"
+ },
+ "field_D": {
+  "name": "field_D",
+  "value": 0.12,
+  "label": "ASSUME",
+  "source": "",
+  "note": "field diffusion per step on the 12^3 grid"
+ },
+ "field_decay": {
+  "name": "field_decay",
+  "value": 0.2,
+  "label": "ASSUME",
+  "source": "",
+  "note": "field decay per step"
+ },
+ "ictal_A": {
+  "name": "ictal_A",
+  "value": 0.6,
+  "label": "ASSUME",
+  "source": "",
+  "note": "a region is 'ictal-like' if mean A>0.6 and ..."
+ },
+ "ictal_R": {
+  "name": "ictal_R",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "",
+  "note": "... hive order R>0.55 (high activity + high synchrony)"
+ },
+ "focus_frac_mesial": {
+  "name": "focus_frac_mesial",
+  "value": 0.8,
+  "label": "DIRECT",
+  "source": "WIKI_TLE",
+  "note": "80% of TLE is mesial and ~80% of temporal seizures begin mesially -> focus in ERC/HPC"
+ },
+ "focus_shift_interictal": {
+  "name": "focus_shift_interictal",
+  "value": 0.22,
+  "label": "ASSUME",
+  "source": "",
+  "note": "extra drive added to ERC+HPC in the interictal-like scenario"
+ },
+ "focus_shift_ictal": {
+  "name": "focus_shift_ictal",
+  "value": 0.62,
+  "label": "ASSUME",
+  "source": "",
+  "note": "extra drive added to ERC+HPC in the ictal-like scenario"
+ },
+ "lock_plv": {
+  "name": "lock_plv",
+  "value": 0.9,
+  "label": "ASSUME",
+  "source": "TEMPLATE_CILIA(LOCK_PLV=0.9)",
+  "note": "PLV running mean (tau 1 s) above which a string counts as phase-locked"
+ },
+ "lock_hold_s": {
+  "name": "lock_hold_s",
+  "value": 1.5,
+  "label": "ASSUME",
+  "source": "",
+  "note": "PLV>=lock_plv sustained 1 s -> LOCKED; unlock below 0.6"
+ },
+ "lock_boost": {
+  "name": "lock_boost",
+  "value": 1.5,
+  "label": "ASSUME",
+  "source": "",
+  "note": "coupling multiplier while a string is LOCKED"
+ },
+ "snap_tension": {
+  "name": "snap_tension",
+  "value": 0.42,
+  "label": "ASSUME",
+  "source": "",
+  "note": "tension=(W/W0)*|A_a-A_b|; snap if >0.55 ..."
+ },
+ "snap_hold_s": {
+  "name": "snap_hold_s",
+  "value": 0.3,
+  "label": "ASSUME",
+  "source": "",
+  "note": "... sustained 0.3 s"
+ },
+ "snap_refractory_s": {
+  "name": "snap_refractory_s",
+  "value": 3.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "a snapped string reconnects after 3 s"
+ },
+ "ltp_eta": {
+  "name": "ltp_eta",
+  "value": 0.02,
+  "label": "ASSUME",
+  "source": "WIKI_LTP,WIKI_HEBB,OCW_901_DECL",
+  "note": "Hebbian rate: dW/W0=eta*ACh*NMDAgate*(A_a*A_b-0.09) per s, W/W0 bounded 0.25..4 (LTP/LTD)"
+ },
+ "tau_ecb": {
+  "name": "tau_ecb",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "WIKI_ECB",
+  "note": "on-demand retrograde endocannabinoid, target=2*max(0,A-0.4)"
+ },
+ "ecb_max": {
+  "name": "ecb_max",
+  "value": 0.6,
+  "label": "ASSUME",
+  "source": "",
+  "note": "max presynaptic release suppression fraction"
+ },
+ "ecb_gaba_weight": {
+  "name": "ecb_gaba_weight",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "WIKI_ECB,WIKI_CB1",
+  "note": "CB1 also suppresses GABA release (DSI), at half the weight it suppresses glutamate"
+ },
+ "g_5ht1a": {
+  "name": "g_5ht1a",
+  "value": 0.04,
+  "label": "ASSUME",
+  "source": "WIKI_5HT1A",
+  "note": "inhibitory postsynaptic 5-HT1A drive drop per unit 5-HT1A tone (high density in cortex/hippocampus/amygdala/raphe)"
+ },
+ "g_5ht2a": {
+  "name": "g_5ht2a",
+  "value": 0.04,
+  "label": "ASSUME",
+  "source": "WIKI_5HT2A",
+  "note": "excitatory 5-HT2A drive gain per unit 5-HT2A tone (neocortex/PFC)"
+ },
+ "ht2a_noise": {
+  "name": "ht2a_noise",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "WIKI_PSILOCIN",
+  "note": "cortical phase-noise multiplier per unit 5-HT2A excess (psychedelic effect is 5-HT2A-mediated)"
+ },
+ "tau_pge2": {
+  "name": "tau_pge2",
+  "value": 5.0,
+  "label": "ASSUME",
+  "source": "WIKI_COX,WIKI_PGE2",
+  "note": "prostaglandin-E2 time constant (s) from COX activity"
+ },
+ "g_pge2": {
+  "name": "g_pge2",
+  "value": 0.1,
+  "label": "ASSUME",
+  "source": "WIKI_PGE2,WIKI_TOOTHACHE",
+  "note": "peripheral (tooth/sinus) sensitisation gain per unit PGE2"
+ },
+ "ach_tone": {
+  "name": "ach_tone",
+  "value": 1.0,
+  "label": "ASSUME",
+  "source": "WIKI_THETA,WIKI_ACH",
+  "note": "acetylcholine tone; scales LTP rate and familiarity encoding (atropine-sensitive theta)"
+ },
+ "cap_density": {
+  "name": "cap_density",
+  "value": 0.55,
+  "label": "ASSUME",
+  "source": "",
+  "note": "pressure capacity per agent per unit region volume"
+ },
+ "sponge_frac": {
+  "name": "sponge_frac",
+  "value": 0.25,
+  "label": "ASSUME",
+  "source": "TEMPLATE_SPONGE",
+  "note": "sponge capacity as a fraction of region capacity"
+ },
+ "sponge_absorb": {
+  "name": "sponge_absorb",
+  "value": 2.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "fraction of excess pressure absorbed per s"
+ },
+ "sponge_drain": {
+  "name": "sponge_drain",
+  "value": 0.15,
+  "label": "ASSUME",
+  "source": "",
+  "note": "sponge drain per s"
+ },
+ "sponge_relief": {
+  "name": "sponge_relief",
+  "value": 0.08,
+  "label": "ASSUME",
+  "source": "",
+  "note": "drive removed per unit sponge-fill fraction (sponge quiets the region)"
+ },
+ "pip_persist_s": {
+  "name": "pip_persist_s",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "",
+  "note": "sponge >95% full AND excess still arriving for 0.5 s -> PIP expansion event"
+ },
+ "pip_growth": {
+  "name": "pip_growth",
+  "value": 0.04,
+  "label": "ASSUME",
+  "source": "",
+  "note": "region radius x1.04 per expansion (volume x~1.125); no hard cap, boundary grows"
+ },
+ "overflow_rate": {
+  "name": "overflow_rate",
+  "value": 3.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "controlled overflow packets per s per unit excess, routed along strings to neighbours"
+ },
+ "emit_rate": {
+  "name": "emit_rate",
+  "value": 6.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "signal packets per s per string per unit activity above 0.35"
+ },
+ "packet_speed": {
+  "name": "packet_speed",
+  "value": 2.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "unit-cube lengths per s"
+ },
+ "packet_gain": {
+  "name": "packet_gain",
+  "value": 0.03,
+  "label": "ASSUME",
+  "source": "",
+  "note": "drive delivered per landed+crossed packet (decays tau 0.2 s)"
+ },
+ "p_land": {
+  "name": "p_land",
+  "value": 0.85,
+  "label": "ASSUME",
+  "source": "TEMPLATE",
+  "note": "probability an arriving packet lands on the carpet (else bounces to the sponge)"
+ },
+ "k_cross": {
+  "name": "k_cross",
+  "value": 4.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "base crossing rate on a carpet (per s)"
+ },
+ "c_sweep": {
+  "name": "c_sweep",
+  "value": 6.0,
+  "label": "ASSUME",
+  "source": "TEMPLATE_CILIA",
+  "note": "sweep (clearance) rate = c_sweep*coverage*wave_order*(f/f_ref) for motile carpets"
+ },
+ "c_hold": {
+  "name": "c_hold",
+  "value": 1.5,
+  "label": "ASSUME",
+  "source": "TEMPLATE_CILIA",
+  "note": "trap: crossing rate divided by (1+c_hold*(1-wave_order)); a disordered carpet traps, a coherent one sweeps"
+ },
+ "cbf_sinonasal_hz": {
+  "name": "cbf_sinonasal_hz",
+  "value": 15.0,
+  "label": "DERIVED",
+  "source": "WIKI_MUCOCILIARY",
+  "note": "sinonasal/airway cilia 10-20 beats/s -> midpoint 15 Hz"
+ },
+ "cbf_sinonasal_sd": {
+  "name": "cbf_sinonasal_sd",
+  "value": 2.5,
+  "label": "DERIVED",
+  "source": "WIKI_MUCOCILIARY",
+  "note": "(20-10)/4"
+ },
+ "cbf_ependyma_hz": {
+  "name": "cbf_ependyma_hz",
+  "value": 36.4,
+  "label": "DIRECT",
+  "source": "OCALLAGHAN2012",
+  "note": "brain ependymal cilia 36.4 Hz (rat, 37 C) -> RODENT PROXY"
+ },
+ "cbf_ependyma_sd": {
+  "name": "cbf_ependyma_sd",
+  "value": 9.0,
+  "label": "DIRECT",
+  "source": "SCOPULOVIC2022",
+  "note": "mouse ependymal CBF SD 9.0 Hz -> RODENT PROXY"
+ },
+ "cbf_vestib_hz": {
+  "name": "cbf_vestib_hz",
+  "value": 0.0,
+  "label": "ASSUME",
+  "source": "WIKI_HAIRCELL",
+  "note": "vestibular hair bundles are sensory (non-motile): natural beat 0; they are driven by head-motion input + strings"
+ },
+ "vestib_T1_s": {
+  "name": "vestib_T1_s",
+  "value": 0.005,
+  "label": "DIRECT",
+  "source": "WIKI_VESTIBULAR",
+  "note": "cupula/semicircular-canal short time constant ~5 ms"
+ },
+ "vestib_T2_s": {
+  "name": "vestib_T2_s",
+  "value": 20.0,
+  "label": "DIRECT",
+  "source": "WIKI_VESTIBULAR",
+  "note": "cupula/semicircular-canal long time constant ~20 s"
+ },
+ "fam_tau": {
+  "name": "fam_tau",
+  "value": 0.4,
+  "label": "ASSUME",
+  "source": "OCW_901_DECL,PMID11884648",
+  "note": "perirhinal/parahippocampal familiarity signal time constant (s)"
+ },
+ "rec_tau": {
+  "name": "rec_tau",
+  "value": 0.4,
+  "label": "ASSUME",
+  "source": "OCW_901_DECL,PMID17905870",
+  "note": "hippocampal recollection signal time constant (s)"
+ },
+ "fam_gain": {
+  "name": "fam_gain",
+  "value": 1.0,
+  "label": "ASSUME",
+  "source": "PMID15365137",
+  "note": "familiarity rises with ERC+PRC activity and ACh"
+ },
+ "rec_gain": {
+  "name": "rec_gain",
+  "value": 1.0,
+  "label": "ASSUME",
+  "source": "PMID21924679",
+  "note": "recollection rises with HPC activity AND rhinal-hippocampal coupling (locked ERC-HPC string)"
+ },
+ "dejavu_fam_hi": {
+  "name": "dejavu_fam_hi",
+  "value": 0.5,
+  "label": "ASSUME",
+  "source": "FRONTIERS2024",
+  "note": "deja-vu-like event = familiarity>0.55 ..."
+ },
+ "dejavu_mismatch": {
+  "name": "dejavu_mismatch",
+  "value": 0.3,
+  "label": "ASSUME",
+  "source": "PMID22957231",
+  "note": "... while (familiarity - recollection) > 0.30: 'decoupled familiarity'"
+ },
+ "vestib_to_PIVC": {
+  "name": "vestib_to_PIVC",
+  "value": 0.06,
+  "label": "ASSUME",
+  "source": "PMID21223979,PMID11810147",
+  "note": "vestibular drive -> parieto-insular vestibular cortex (PIVC) region"
+ },
+ "PIVC_to_temporal": {
+  "name": "PIVC_to_temporal",
+  "value": 0.05,
+  "label": "ASSUME",
+  "source": "PMID25795644,PMID28109990",
+  "note": "PIVC <-> temporal strings (vertiginous-aura coupling); EEG in epileptic vertigo is temporal 79.8%"
+ },
+ "tooth_to_trigeminal": {
+  "name": "tooth_to_trigeminal",
+  "value": 0.08,
+  "label": "ASSUME",
+  "source": "WIKI_TRIGEMINAL,WIKI_REFERRED",
+  "note": "tooth/pulp nociception -> trigeminal relay"
+ },
+ "trigeminal_conv": {
+  "name": "trigeminal_conv",
+  "value": 0.05,
+  "label": "ASSUME",
+  "source": "PMID30847968,WIKI_REFERRED",
+  "note": "trigeminal convergence: referred coupling to temporal/insular regions"
+ },
+ "sinus_to_tooth": {
+  "name": "sinus_to_tooth",
+  "value": 0.05,
+  "label": "ASSUME",
+  "source": "WIKI_TOOTHACHE",
+  "note": "maxillary-sinus pressure referred to upper teeth (superior alveolar nerves)"
+ },
+ "ent_pressure_gain": {
+  "name": "ent_pressure_gain",
+  "value": 1.0,
+  "label": "ASSUME",
+  "source": "WIKI_BAROTRAUMA,WIKI_EUSTACHIAN",
+  "note": "ENT cavities (sinus/middle ear) as boundary buffers: pressure pushes PIP growth when local capacity is exceeded"
+ },
+ "vestib_drive_base": {
+  "name": "vestib_drive_base",
+  "value": 0.0,
+  "label": "ASSUME",
+  "source": "",
+  "note": "head-motion drive (0 at rest)"
+ }
+}

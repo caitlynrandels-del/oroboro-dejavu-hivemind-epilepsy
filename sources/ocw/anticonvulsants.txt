@@ -1,0 +1,257 @@
+Harvard-MIT Division of Health Sciences and Technology
+HST.151: Principles of Pharmocology
+Instructor: Dr. David Standaert
+                                                                                           Standaert 1
+                                                                                           March 2005
+
+
+
+                                                Neuropharmacology III
+                                                         Anticonvulsants
+
+                  What are seizures?
+                     •   Seizures are episodes of neurologic dysfunction arising from abnormal
+                         synchronous activity of neurons.
+                     •   Alterations of consciousness and abnormal motor activity are the most
+                         common manifestations
+                     •   Epilepsy (recurring seizures without a clear precipitant) is common,
+                         affecting about 1% of the population
+                     •   Pharmacological treatment is very successful in the majority of cases, but
+                         requires accurate diagnosis and classification of seizures
+
+                  Classification of seizures:
+                     •   Partial seizures (focal onset)
+                          ¾ Simple partial seizures most common; “Jacksonian march” sometimes
+                             observed. May also affect sensory and autonomic systems
+                          ¾ Complex partial: impairment of consciousness, with or without motor or
+                             other signs
+                          ¾ Either simple or complex partial seizures may become secondarily
+                             generalized, producing a tonic-clonic seizure.
+                     •   Primary generalized seizures - bilateral onset
+                          ¾ Typified by absence (“petit mal”) seizures, which can be recognized by
+                             clinical characteristics as well as interictal EEG abnormalities (3Hz
+                             spike and wave).
+                     •   Strategies for the discovery of anticonvulsant drugs:
+                          ¾ “Traditional” – screening of compounds in animals models of epilepsy
+                          ¾ “Rational” – based on presumed mechanism of seizure initiation or
+                             propagation
+                                 Inhibit repetitive activity – e.g., blockade of voltage-dependent
+                                   Na+ channels
+                                 Increase inhibitory input – e.g., GABA enhancers
+                                 Reduce excitatory input – e.g., glutamate antagonists
+
+                  Drugs for treatment of partial seizures or generalized tonic-clonic seizures:
+                     •   phenytoin
+                          ¾ One of the oldest and most widely used anticonvulsants.
+                          ¾ Mechanism uncertain, but probably related to effect on Na+ channels.
+                          ¾ May be administered orally or IV.
+                          ¾ Pharmacokinetics are complex:
+                               oral absorption is good but rate is variable.
+                                                                         Standaert 2
+                                                                         March 2005
+
+             highly protein-bound - important to note that usual laboratory test
+              measures total, not free phenytoin
+             metabolism is primarily hepatic. Exhibits saturation kinetics, so
+              that small increment in dose can produce an abrupt rise in
+              equilibrium concentration.
+             half-life averages 22 hours but highly variable; bid dosing usually
+              satisfactory
+             induces hepatic metabolism of other anticonvulsants as well as
+              anticoagulants
+             Acute toxicity of oral form is usually nystagmus, ataxia and
+              diplopia; sedation may also occur.
+             Chronic administration causes hirsuitism, gingival hyperplasia,
+              cerebellar dysfunction, and peripheral neuropathy
+             Hypersensitivity with fever, rash which may progress to
+              exfoliation (Stevens-Johnson syndrome) is relatively infrequent,
+              but requires discontinuation of the drug in most cases.
+•   Fosphenytoin (Cerebyx) a “prodrug”
+     ¾ fosphenytoin is rapidly metabolized to phenytoin
+     ¾ fosphenytoin is water soluble; allows IM administration, and eliminates
+       toxicity of propylene glycol vehicle required for phenytoin
+     ¾ 1200 mg phenytoin = $1.50; fosphenytoin = $119.00
+
+Fosphenytoin                            phenytoin
+
+
+                    phosphotase                              H       H
+                                                                            -3
+                                                         +           +    PO4
+              N
+    HN                OPOO               HN         HN           O
+
+          O                                    O
+
+
+
+•   Carbamazepine
+     ¾ Structural features similar to phenytoin; mechanism of action likely
+       similar as well.
+     ¾ Available in oral form only; rate of absorption variable.
+     ¾ Protein binding less than that of phenytoin.
+     ¾ Metabolism is primarily hepatic; induces own metabolism, as well as
+       that of other drugs (OCP’s, warfarin, other anticonvulsants particularly
+       problematic).
+     ¾ Half-life is 10-20 hours; tid dosing usually satisfactory, although qid
+       sometimes required
+     ¾ Several active metabolites, including a 10,11 epoxide, contribute to
+       both anticonvulsant activity and toxicity
+                                                                    Standaert 3
+                                                                    March 2005
+
+    ¾ Most common effects of toxicity are ataxia and diplopia, sedation also
+      observed. May also cause hyponatremia.
+    ¾ Aplastic anemia may occur and can be fatal. This is rare (6-8/million
+      patients/year) but requires monitoring of CBC.
+    ¾ Oxcarbazepine – a derivative, does not form epoxide metabolites and
+      may have lower incidence of adverse effects.
+•   Barbiturates
+     ¾ Family of drugs used for hypnotic, anesthetic and anticonvulsant
+       applications
+     ¾ Mechanism probably related to increased GABA-mediated chloride
+       conductance
+     ¾ Two members of class commonly used as anticonvulsants:
+           Phenobarbital
+                 May be administered PO, IM or IV
+                 Long half-life (about 100 hours), hepatic metabolism.
+                   Strong inducer of microsomal system.
+                 Frequently used in infants; less commonly used in adults
+                   because of dose-related sedation.
+           Primidone
+                 Parent drug has anticonvulsant properties, but is
+                   metabolized rapidly by the liver to phenobarbital and
+                   PEMA.
+                 Toxicity similar to that of phenobarbital
+•   Valproic acid
+
+                      CH3CH2CH2
+                                         CHCOOH
+                      CH3CH2CH2
+
+    ¾ Carboxylic acid, structurally distinct from other current classes of
+      anticonvulsants.
+    ¾ Mechanism uncertain - effective against both partial and primary
+      generalized seizures; drug of choice for myoclonic epilepsy
+    ¾ Oral or IV administration
+    ¾ Hepatic metabolism, with half life 8-12 hours. Induces metabolism of
+      other anticonvulsants
+    ¾ Common adverse effects are tremor, weight gain, nausea.
+    ¾ Most significant risk is hepatotoxicity, which may be fatal. Occurs most
+      often in infants under 2 years when taking multiple anticonvulsants.
+•   Drugs for primary generalized epilepsy
+
+    ¾ Ethosuccimide
+         drug of choice for treatment of absence seizure. Also effective in
+           other forms of primary generalized epilepsy, but not usually
+           effective in partial seizures.
+                                                                       Standaert 4
+                                                                       March 2005
+
+      ¾ Valproic acid
+           effective in generalized as well as focal epilepsy; particularly
+              useful when several seizure types are present.
+  •   New anticonvulsants
+       ¾ Because they are new, the clinical indications for these agents are not
+         yet completely defined, and none are currently used as the first
+         treatment for epilepsy.
+       ¾ Felbamate was approved by the FDA in early 1994 and was the first
+         new drug for epilepsy to be approved in 15 years. Although there was
+         great initial enthusiasm for this agent, in less than a year post-
+         marketing surveillance revealed an unacceptably high rate of drug-
+         related aplastic anemia.
+       ¾ Lamotrigine was approved in late 1994. It is thought to act by blockade
+         of sodium channels; useful in partial seizures and possibly also in
+         primary generalized seizures.
+       ¾ Gabapentin is approved for use as an “add-on” medication for
+         treatment of partial seizures. Mechanism is uncertain; toxicity is low
+         and does not induce or inhibit metabolism of other anticonvulsants.
+       ¾ Topiramate approved in 1997; unknown mechanism, possibly acts on
+         voltage-gated Na+ channels.
+       ¾ Tiagabin - an inhibitor of GABA reuptake, approved in 1997 as “add-
+         on” for treatment of partial seizures.
+       ¾ Levetiracetam – analog of piracetam, mechanism uncertain, approved
+         as “add-on” for refractory partial seizures
+       ¾ Vigabatrin - an inhibitor of GABA transaminase, the degradative
+         enzyme for GABA; approved as an “add-on” agent in refractory
+         epilepsy
+       ¾ Zonisamide, a sulfonamide derivative approved for partial seizures;
+         acts on Na+ channels
+
+Benzodiazepines:
+     ¾ An important anticonvulsant use of benzodiazepines is in setting of
+        urgent treatment of status epilepticus (see below). Two agents are
+        frequently used, diazepam and lorazepam. These are particularly
+        suitable because of rapid action after intravenous injection.
+     ¾ Note that although biological half-life of diazepam is long, duration of
+        action when used IV is short, because activity is terminated by
+        redistribution
+     ¾ Oral benzodiazepines are not frequently used alone in primary
+        treatment of epilepsy, although sometimes a useful adjunct in both
+        focal and generalized seizures
+
+Principles for the Management of epilepsy
+  •   Attempt to classify, localize and investigate underlying etiology
+  •   Not every seizure is an indication for anticonvulsant therapy
+  •   In general, monotherapy is preferred to the use of multiple drugs
+                                                                         Standaert 5
+                                                                         March 2005
+
+  •   Serum drug levels are a guide to therapy, but you should treat the
+       patient, not the numbers
+  •   Roughly 80% of patients with epilepsy can achieve good control with
+       one agent; >90% with two or more.
+  •   In refractory epilepsy, surgical treatment may be appropriate
+
+Pregnancy and the use of anticonvulsant drugs
+ •     All of the anticonvulsant drugs have been reported to have
+      teratogenic effects
+ •     Also important to recognize that uncontrolled seizures have an
+      adverse effect on the fetus. Most important period is first 12 weeks
+ •     In general, the best approach is to keep the number of drugs low
+      (monotherapy if possible) and use the lowest dose which provides
+      adequate control.
+ •     Valproic acid should probably be avoided if at all possible, as the
+      increased incidence of neural tube defects with this drug is well
+      documented.
+ •     Abrupt discontinuation of anticonvulsants during pregnancy is not
+      advisable
+
+Emergency medicine: treatment of status epilepticus
+  •   Definition and identification
+       ¾ Status epilepticus is a state of repeated or continuous seizures.
+       ¾ Often defined operationally as a single seizure lasting more than 20
+          minutes, or repeated seizures without recovery of consciousness
+       ¾ Prolonged status epilepticus leads to irreversible brain injury and has a
+          very high rate of mortality. Goal of therapy should be to achieve control
+          of seizure within 60 minutes or less
+  •   Management
+      ¾ ABC’s - Airway, Breathing, Circulation
+      ¾ IV access - obtain initial labs (electrolytes, ABG, CBC, tox screen,
+         anticonvulsant levels). History and examination should be performed
+         concurrently
+      ¾ Administer glucose (50g IV) and thiamin (100mg IV)
+      ¾ Initial treatment: - lorazepam, 1-2 mg IV, repeat at 3-5 min intervals to
+         10 mg total
+      ¾ Administer a long acting agent - phenytoin or fosphenytoin - 15-20
+         mg/kg IV. With phenytoin, do not exceed 50 mg/min. Not compatible
+         with IV fluids containing glucose. Often causes hypotension, and may
+         provoke arrhythmia - continual monitoring required. Fosphenytoin
+         much safer - but also more expensive !
+      ¾ If seizures persist, next agent is phenobarbital. Initial dose is 5 mg/kg
+         IV. May be repeated to 10-15 mg/kg total. These large doses of
+                                                                    Standaert 6
+                                                                    March 2005
+
+        phenobarbital often produce respiratory depression or arrest, as well
+        as hypotension; intubation, respiratory support, and pressors may be
+        required.
+      ¾ Seizures which are refractory to these measures require urgent expert
+        consultation. Barbiturate coma induced by high doses of pentobarbital,
+        a short half-life barbiturate, is used in many centers.
+
+References:
+
+Rogawski MA, Loscher W. The neurobiology of antiepileptic drugs. Nat Rev
+Neurosci. 2004 Jul;5(7):553-64
+

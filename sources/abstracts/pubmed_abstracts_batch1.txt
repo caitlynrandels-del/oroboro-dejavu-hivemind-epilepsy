@@ -1,0 +1,1296 @@
+1. Clin Neurophysiol. 2012 Mar;123(3):489-95. doi: 10.1016/j.clinph.2011.08.012. 
+Epub 2011 Sep 15.
+
+Rhinal-hippocampal interactions during déjà vu.
+
+Bartolomei F(1), Barbeau EJ, Nguyen T, McGonigal A, Régis J, Chauvel P, Wendling 
+F.
+
+Author information:
+(1)INSERM, U751, Laboratoire de Neurophysiologie et Neuropsychologie, Marseille 
+F-13005, France. fabrice.bartolomei@ap-hm.fr
+
+OBJECTIVE: The phenomenon of 'déjà vu' is caused by acute disturbance of 
+mnemonic systems of the medial temporal lobe (MTL). In epileptic patients 
+investigated with intracerebral electrodes, déjà vu can be more readily induced 
+by stimulation of the rhinal cortices (RCs) than the hippocampus (H). Whether 
+déjà vu results from acute dysfunction of the familiarity system alone 
+(sustained by RC) or from more extensive involvement of the MTL region 
+(including H) is debatable.
+METHODS: We analysed the synchronisation of intracerebral electroencephalography 
+(EEG) signals recorded from RC, H and amygdala (A) in epileptic patients in whom 
+déjà vu was induced by electrical stimulation. EEG signal correlations (between 
+signals from RC, A and H) were evaluated using a nonlinear regression.
+RESULTS: In comparison with RC stimulations that did not lead to déjà vu (DV-), 
+stimulations triggering déjà vu (DV+) were associated with increased broadband 
+EEG correlation (p=0.01). Changes in correlations were significantly different 
+in the theta band for RC-A (p=0.007) and RC-H (p=0.01) and in the beta band for 
+RC-H (p=0.001) interactions.
+CONCLUSION: Déjà vu is associated with increased EEG signal correlation between 
+MTL structures.
+SIGNIFICANCE: Results are in favour of a mechanism involving transient 
+co-operation between various MTL structures, not limited to RC alone.
+
+Copyright © 2011 International Federation of Clinical Neurophysiology. Published 
+by Elsevier Ireland Ltd. All rights reserved.
+
+DOI: 10.1016/j.clinph.2011.08.012
+PMID: 21924679 [Indexed for MEDLINE]
+
+
+2. Neurology. 2004 Sep 14;63(5):858-64. doi: 10.1212/01.wnl.0000137037.56916.3f.
+
+Cortical stimulation study of the role of rhinal cortex in déjà vu and 
+reminiscence of memories.
+
+Bartolomei F(1), Barbeau E, Gavaret M, Guye M, McGonigal A, Régis J, Chauvel P.
+
+Author information:
+(1)Service de Neurophysiologie Clinique, CHU Timone-264 Rue st Pierre, 
+13005-Marseille, France. fbartolo@medecine.univ-mrs.fr
+
+OBJECTIVE: To study the role of perirhinal (PC) and entorhinal cortices (EC) in 
+dreamy state symptoms (déjà vu and reminiscence of scenes). These phenomena have 
+been attributed to functional alteration of memory networks supported by the 
+medial temporal lobes, principally involving the amygdala and hippocampus. The 
+role of sub-hippocampal structures (EC and PC) in inducing these phenomena has 
+not previously been addressed.
+METHODS: The authors studied the symptoms evoked by direct electrical 
+stimulations of PC and EC in comparison with those obtained after stimulation of 
+the amygdala and hippocampus. Stimulations were performed in a group of 24 
+patients with epilepsy, during stereoelectroencephalographic (SEEG) recordings 
+in the setting of presurgical evaluation. All patients had electrodes that 
+sampled the rhinal cortices, amygdala, and hippocampus.
+RESULTS: A total of 280 stimulations were analyzed. Entorhinal and perirhinal 
+stimulations induced classic mesial temporal lobe responses (emotional, 
+dysautonomic) but also more specific responses, particularly the déjà vu 
+phenomenon and reminiscence of scenes. Such déjà vu or déjà vécu type responses 
+were produced proportionately more often by stimulation of the EC than by 
+stimulation of the amygdala and hippocampus. In particular, déjà vu was 
+associated with stimulation of the EC and reminiscence of memories with PC 
+stimulation.
+CONCLUSION: This study strongly suggests that experiential symptoms are largely 
+dependent upon functional modification of the physiology of the rhinal cortices.
+
+DOI: 10.1212/01.wnl.0000137037.56916.3f
+PMID: 15365137 [Indexed for MEDLINE]
+
+
+3. Nat Neurosci. 2001 Dec;4(12):1259-64. doi: 10.1038/nn759.
+
+Human memory formation is accompanied by rhinal-hippocampal coupling and 
+decoupling.
+
+Fell J(1), Klaver P, Lehnertz K, Grunwald T, Schaller C, Elger CE, Fernández G.
+
+Author information:
+(1)Department of Epileptology, University of Bonn, Sigmund-Freud Str. 25, 
+D-53105 Bonn, Germany. juergen.fell@meb.uni-bonn.de
+
+Comment in
+    Nat Neurosci. 2001 Dec;4(12):1159-60. doi: 10.1038/nn1201-1159.
+
+In humans, distinct processes within the hippocampus and rhinal cortex support 
+declarative memory formation. But do these medial temporal lobe (MTL) 
+substructures directly cooperate in encoding new memories? Phase synchronization 
+of gamma-band electroencephalogram (EEG) oscillations (around 40 Hz) is a 
+general mechanism of transiently connecting neural assemblies. We recorded 
+depth-EEG from within the MTL of epilepsy patients performing a memorization 
+task. Successful as opposed to unsuccessful memory formation was accompanied by 
+an initial elevation of rhinal-hippocampal gamma synchronization followed by a 
+later desynchronization, suggesting that effective declarative memory formation 
+is accompanied by a direct and temporarily limited cooperation between both MTL 
+substructures.
+
+DOI: 10.1038/nn759
+PMID: 11694886 [Indexed for MEDLINE]
+
+
+4. Neurology. 2015 Apr 14;84(15):1595-604. doi: 10.1212/WNL.0000000000001474.
+Epub  2015 Mar 20.
+
+Clinical and electrographic findings in epileptic vertigo and dizziness: a 
+systematic review.
+
+Tarnutzer AA(1), Lee SH(2), Robinson KA(2), Kaplan PW(2), Newman-Toker DE(2).
+
+Author information:
+(1)From the Department of Neurology (A.A.T.), University Hospital Zurich and the 
+University of Zurich, Switzerland; the Department of Neurology (S.-H.L.), 
+Chonnam National University Medical School, Gwangju, South Korea; the 
+Departments of Medicine (K.A.R.), Neurology (D.E.N.-T.), and Otolaryngology Head 
+& Neck Surgery (D.E.N.-T.), The Johns Hopkins University School of Medicine; and 
+the Department of Neurology (P.W.K.), Johns Hopkins Bayview Medical Center, 
+Baltimore, MD. alexander.tarnutzer@access.uzh.ch.
+(2)From the Department of Neurology (A.A.T.), University Hospital Zurich and the 
+University of Zurich, Switzerland; the Department of Neurology (S.-H.L.), 
+Chonnam National University Medical School, Gwangju, South Korea; the 
+Departments of Medicine (K.A.R.), Neurology (D.E.N.-T.), and Otolaryngology Head 
+& Neck Surgery (D.E.N.-T.), The Johns Hopkins University School of Medicine; and 
+the Department of Neurology (P.W.K.), Johns Hopkins Bayview Medical Center, 
+Baltimore, MD.
+
+OBJECTIVE: Seizures can cause vestibular symptoms, even without obvious 
+epileptic features. We sought to characterize epileptic vertigo or dizziness 
+(EVD) to improve differentiation from nonepileptic causes, particularly when 
+vestibular symptoms are the sole manifestation.
+METHODS: We conducted a systematic review with electronic (Medline) and manual 
+search for English-language studies (1955-2014). Two independent reviewers 
+selected studies. Study/patient characteristics were abstracted. We defined 3 
+study population types: (1) seizures, some experiencing vertigo/dizziness 
+(disease cohort); (2) vertigo/dizziness, some due to seizures (symptom cohort); 
+(3) vertigo/dizziness due to seizures in all patients (EVD-only cohort).
+RESULTS: We identified 84 studies describing 11,354 patients (disease cohort = 
+8,129; symptom cohort = 2,965; EVD-only cohort = 260). Among 1,055 EVD patients 
+in whom a distinction could be made, non-isolated EVD was present in 8.5%, 
+isolated EVD in 0.8%. Thorough diagnostic workups (ictal EEG, vestibular 
+testing, and brain MRI to exclude other causes) were rare (<0.1%). Ictal EEG was 
+reported in 487 (4.3%), formal neuro-otologic assessment in 1,107 (9.7%). 
+Localized EEG abnormalities (n = 350) were most frequently temporal (79.8%) and 
+uncommonly parietal (11.8%). Duration of episodic vestibular symptoms varied, 
+but was very brief (<30 seconds) in 69.6% of isolated EVD and 6.9% of 
+non-isolated EVD.
+CONCLUSIONS: Non-isolated EVD is much more prevalent than isolated EVD, which 
+appears to be rare. Diagnostic evaluations for EVD are often incomplete. EVD is 
+primarily associated with temporal lobe seizures; whether this reflects greater 
+epidemiologic prevalence of temporal lobe seizures or a tighter association with 
+dizziness/vertigo presentations than with other brain regions remains unknown. 
+Consistent with clinical wisdom, isolated EVD spells often last just seconds, 
+although many patients experience longer spells.
+
+© 2015 American Academy of Neurology.
+
+DOI: 10.1212/WNL.0000000000001474
+PMCID: PMC4408281
+PMID: 25795644 [Indexed for MEDLINE]
+
+
+5. J Physiol. 2013 Feb 15;591(4):787-97. doi: 10.1113/jphysiol.2012.239590. Epub 
+2012 Nov 26.
+
+Synchronization and desynchronization in epilepsy: controversies and hypotheses.
+
+Jiruska P(1), de Curtis M, Jefferys JG, Schevon CA, Schiff SJ, Schindler K.
+
+Author information:
+(1)Department of Developmental Epileptology, Institute of Physiology, Academy of 
+Sciences of Czech Republic, Prague 4-Krc, Czech Republic. 
+jiruskapremysl@gmail.com
+
+Epilepsy has been historically seen as a functional brain disorder associated 
+with excessive synchronization of large neuronal populations leading to a 
+hypersynchronous state. Recent evidence showed that epileptiform phenomena, 
+particularly seizures, result from complex interactions between neuronal 
+networks characterized by heterogeneity of neuronal firing and dynamical 
+evolution of synchronization. Desynchronization is often observed preceding 
+seizures or during their early stages; in contrast, high levels of 
+synchronization observed towards the end of seizures may facilitate termination. 
+In this review we discuss cellular and network mechanisms responsible for such 
+complex changes in synchronization. Recent work has identified 
+cell-type-specific inhibitory and excitatory interactions, the dichotomy between 
+neuronal firing and the non-local measurement of local field potentials distant 
+to that firing, and the reflection of the neuronal dark matter problem in 
+non-firing neurons active in seizures. These recent advances have challenged 
+long-established views and are leading to a more rigorous and realistic 
+understanding of the pathophysiology of epilepsy.
+
+DOI: 10.1113/jphysiol.2012.239590
+PMCID: PMC3591697
+PMID: 23184516 [Indexed for MEDLINE]
+
+
+6. Memory. 2021 Aug;29(7):843-858. doi: 10.1080/09658211.2019.1673426. Epub 2019 
+Oct 6.
+
+Déjà vu and prescience in a case of severe episodic amnesia following bilateral 
+hippocampal lesions.
+
+Curot J(1)(2)(3), Pariente J(1)(4), Hupé JM(2)(3), Lotterie JA(4)(5), Mirabel 
+H(1), Barbeau EJ(2)(3).
+
+Author information:
+(1)Neurologie, Hôpital Purpan, Centre Hospitalier Universitaire de Toulouse, 
+Toulouse, France.
+(2)Centre de Recherche Cerveau et Cognition, Université de Toulouse, Université 
+Paul Sabatier Toulouse, Toulouse, France.
+(3)CerCo, UMR 5549, Centre National de la Recherche Scientifique, Toulouse Mind 
+and Brain Institute, Toulouse, France.
+(4)INSERM, U1214, TONIC, Toulouse Mind and Brain Institute, Toulouse, France.
+(5)Radiochirurgie stéréotaxique, Hôpital Purpan, Centre Hospitalier 
+Universitaire de Toulouse, Toulouse, France.
+
+Several studies pertaining to déjà vu have consistently made a connection with 
+the perirhinal region, a region located below the hippocampus. This idea is 
+strengthened by the fact that déjà vu is an erroneous sense of familiarity and 
+that familiarity appears to largely depend on the perirhinal region in healthy 
+subjects. In this context, the role of the hippocampus is particularly unclear 
+as it is unknown whether or not it plays a role in the genesis of déjà vu. We 
+report on the case of OHVR, an epileptic patient who suffers from severe 
+episodic amnesia related to massive isolated bilateral damage to the 
+hippocampus. In contrast, the perirhinal region is intact structurally and 
+functionally. This patient reports frequent déjà vu but also another 
+experiential phenomenon with a prominent feeling of prescience, which shows some 
+of the characteristics of déjà vécu. She clearly distinguishes both. She also 
+developed a form of synaesthesia by attributing affective valence to numbers. 
+This study shows that déjà vu can occur in cases of amnesia with massively 
+damaged hippocampi and confirms that the perirhinal region is a core region for 
+déjà vu, using a different approach from previous reports. It also provides 
+clues about a potential influence of hippocampal alterations in déjà vécu.
+
+DOI: 10.1080/09658211.2019.1673426
+PMID: 31587614 [Indexed for MEDLINE]
+
+
+7. Proc Natl Acad Sci U S A. 2007 Oct 9;104(41):16382-7. doi: 
+10.1073/pnas.0705273104. Epub 2007 Sep 28.
+
+Impaired familiarity with preserved recollection after anterior temporal-lobe 
+resection that spares the hippocampus.
+
+Bowles B(1), Crupi C, Mirsattari SM, Pigott SE, Parrent AG, Pruessner JC, 
+Yonelinas AP, Köhler S.
+
+Author information:
+(1)Department of Psychology, University of Western Ontario, London, ON, Canada 
+N6A 5C2.
+
+It is well established that the medial-temporal lobe (MTL) is critical for 
+recognition memory. The MTL is known to be composed of distinct structures that 
+are organized in a hierarchical manner. At present, it remains controversial 
+whether lower structures in this hierarchy, such as perirhinal cortex, support 
+memory functions that are distinct from those of higher structures, in 
+particular the hippocampus. Perirhinal cortex has been proposed to play a 
+specific role in the assessment of familiarity during recognition, which can be 
+distinguished from the selective contributions of the hippocampus to the 
+recollection of episodic detail. Some researchers have argued, however, that the 
+distinction between familiarity and recollection cannot capture functional 
+specialization within the MTL and have proposed single-process accounts. 
+Evidence supporting the dual-process view comes from demonstrations that 
+selective hippocampal damage can produce isolated recollection impairments. It 
+is unclear, however, whether temporal-lobe lesions that spare the hippocampus 
+can produce selective familiarity impairments. Without this demonstration, 
+single-process accounts cannot be ruled out. We examined recognition memory in 
+NB, an individual who underwent surgical resection of left anterior 
+temporal-lobe structures for treatment of intractable epilepsy. Her resection 
+included a large portion of perirhinal cortex but spared the hippocampus. The 
+results of four experiments based on three different experimental procedures 
+(remember-know paradigm, receiver operating characteristics, and 
+response-deadline procedure) indicate that NB exhibits impaired familiarity with 
+preserved recollection. The present findings thus provide a crucial missing 
+piece of support for functional specialization in the MTL.
+
+DOI: 10.1073/pnas.0705273104
+PMCID: PMC1995093
+PMID: 17905870 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.
+
+
+8. J Neuropsychiatry Clin Neurosci. 2002 Winter;14(1):6-10. doi: 
+10.1176/jnp.14.1.6.
+
+Déjà vu: possible parahippocampal mechanisms.
+
+Spatt J(1).
+
+Author information:
+(1)Ludwig Boltzmann Institute for Epilepsy and Neuromuscular Disorders, 
+Rosenhügel Neurological Hospital, Vienna, Austria. josef.spatt@chello.at
+
+Déjà vu experiences are common in normal subjects. In addition, they are 
+established symptoms of temporal lobe seizures. The author argues that the 
+phenomenon is the result of faulty and isolated activity of a recognition memory 
+system that consists of the parahippocampal gyrus and its neocortical 
+connections. This memory system is responsible for judgments of familiarity. The 
+result is that a momentary perceived scene is given the characteristics of 
+familiarity that normally accompany a conscious recollection. The normal 
+functioning of other brain structures involved in memory retrieval--the 
+prefrontal cortex and the hippocampus proper--leads to the perplexing 
+phenomenological quality of déjà vu. The hypothesis accounts for many 
+characteristics of déjà vu in healthy subjects and is well fitting with 
+experimental findings in patients with epilepsy.
+
+DOI: 10.1176/jnp.14.1.6
+PMID: 11884648 [Indexed for MEDLINE]
+
+
+9. Brain Res Rev. 2011 Jun 24;67(1-2):119-46. doi: 
+10.1016/j.brainresrev.2010.12.002. Epub 2011 Jan 9.
+
+The thalamocortical vestibular system in animals and humans.
+
+Lopez C(1), Blanke O.
+
+Author information:
+(1)Laboratory of Cognitive Neuroscience, Brain-Mind Institute, Ecole 
+Polytechnique Fédérale de Lausanne, Swiss Federal Institute of Technology, 
+Lausanne, Switzerland. christophe.lopez@psy.unibe.ch
+
+The vestibular system provides the brain with sensory signals about 
+three-dimensional head rotations and translations. These signals are important 
+for postural and oculomotor control, as well as for spatial and bodily 
+perception and cognition, and they are subtended by pathways running from the 
+vestibular nuclei to the thalamus, cerebellum and the "vestibular cortex." The 
+present review summarizes current knowledge on the anatomy of the 
+thalamocortical vestibular system and discusses data from electrophysiology and 
+neuroanatomy in animals by comparing them with data from neuroimagery and 
+neurology in humans. Multiple thalamic nuclei are involved in vestibular 
+processing, including the ventroposterior complex, the 
+ventroanterior-ventrolateral complex, the intralaminar nuclei and the posterior 
+nuclear group (medial and lateral geniculate nuclei, pulvinar). These nuclei 
+contain multisensory neurons that process and relay vestibular, proprioceptive 
+and visual signals to the vestibular cortex. In non-human primates, the 
+parieto-insular vestibular cortex (PIVC) has been proposed as the core 
+vestibular region. Yet, vestibular responses have also been recorded in the 
+somatosensory cortex (area 2v, 3av), intraparietal sulcus, posterior parietal 
+cortex (area 7), area MST, frontal cortex, cingulum and hippocampus. We analyze 
+the location of the corresponding regions in humans, and especially the human 
+PIVC, by reviewing neuroimaging and clinical work. The widespread vestibular 
+projections to the multimodal human PIVC, somatosensory cortex, area MST, 
+intraparietal sulcus and hippocampus explain the large influence of vestibular 
+signals on self-motion perception, spatial navigation, internal models of 
+gravity, one's body perception and bodily self-consciousness.
+
+Copyright © 2011 Elsevier B.V. All rights reserved.
+
+DOI: 10.1016/j.brainresrev.2010.12.002
+PMID: 21223979 [Indexed for MEDLINE]
+
+
+10. Epilepsy Behav. 2017 Mar;68:51-56. doi: 10.1016/j.yebeh.2016.12.031. Epub
+2017  Jan 19.
+
+Ictal EEG/fMRI study of vertiginous seizures.
+
+Morano A(1), Carnì M(2), Casciato S(1), Vaudano AE(3), Fattouch J(1), Fanella 
+M(1), Albini M(1), Basili LM(1), Lucignani G(4), Scapeccia M(4), Tomassi R(1), 
+Di Castro E(2), Colonnese C(5), Giallonardo AT(1), Di Bonaventura C(6).
+
+Author information:
+(1)Epilepsy Unit, Department of Neurology and Psychiatry, "Sapienza" University, 
+Rome, Italy.
+(2)Department of Molecular medicine, University "Sapienza", Rome, Italy.
+(3)Department of Biomedical, Metabolic, and Neural Science, University of Modena 
+and Reggio Emilia, Nuovo Ospedale Civile S. Agostino Estense (NOCSAE) Hospital, 
+Modena, Italy.
+(4)Neuroradiology Unit, Department of Neurology and Psychiatry, "Sapienza" 
+University, Rome, Italy.
+(5)Neuroradiology Unit, Department of Neurology and Psychiatry, "Sapienza" 
+University, Rome, Italy; Neuroradiology Unit, IRCCS "Neuromed", Pozzilli, IS, 
+Italy.
+(6)Epilepsy Unit, Department of Neurology and Psychiatry, "Sapienza" University, 
+Rome, Italy. Electronic address: c_dibonaventura@yahoo.it.
+
+Vertigo and dizziness are extremely common complaints, related to either 
+peripheral or central nervous system disorders. Among the latter, epilepsy has 
+to be taken into consideration: indeed, vertigo may be part of the initial aura 
+of a focal epileptic seizure in association with other signs/symptoms, or 
+represent the only ictal manifestation, a rare phenomenon known as "vertiginous" 
+or "vestibular" seizure. These ictal symptoms are usually related to a discharge 
+arising from/involving temporal or parietal areas, which are supposed to be a 
+crucial component of the so-called "vestibular cortex". In this paper, we 
+describe three patients suffering from drug-resistant focal epilepsy, 
+symptomatic of malformations of cortical development or perinatal 
+hypoxic/ischemic lesions located in the posterior regions, who presented 
+clusters of vertiginous seizures. The high recurrence rate of such events, 
+recorded during video-EEG monitoring sessions, offered the opportunity to 
+perform an ictal EEG/fMRI study to identify seizure-related hemodynamic changes. 
+The ictal EEG/fMRI revealed the main activation clusters in the 
+temporo-parieto-occipital regions, which are widely recognized to be involved in 
+the processing of vestibular information. Interestingly, ictal deactivation was 
+also detected in the ipsilateral cerebellar hemisphere, suggesting the ictal 
+involvement of cortical-subcortical structures known to be part of the 
+vestibular integration network.
+
+Copyright © 2016 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.yebeh.2016.12.031
+PMID: 28109990 [Indexed for MEDLINE]
+
+
+11. Pract Neurol. 2022 Aug;22(4):317-320. doi: 10.1136/practneurol-2022-003366.
+Epub  2022 Mar 30.
+
+Ictal aphasia in LGI1-related autosomal dominant epilepsy with auditory 
+features.
+
+Moloney PB(1)(2), McHugh J(3), O'Byrne J(4), Llamas Y(5)(2), Lynch T(5)(2), 
+McGovern E(2)(6)(7).
+
+Author information:
+(1)Department of Neurology, Mater Misericordiae University Hospital, Dublin, 
+Ireland patrickmoloney7@gmail.com.
+(2)Dublin Neurological Institute at the Mater Hospital, Dublin, Ireland.
+(3)Department of Neurophysiology, Children's Health Ireland at Our Lady's 
+Children's Hospital and Tallaght University Hospital, Dublin, Ireland.
+(4)National Centre for Inherited Metabolic Disorders, Mater Misericordiae 
+University Hospital, Dublin, Ireland.
+(5)Department of Neurology, Mater Misericordiae University Hospital, Dublin, 
+Ireland.
+(6)Department of Neurology, Beaumont Hospital, Dublin, Ireland.
+(7)Royal College of Surgeons in Ireland, Dublin, Ireland.
+
+Autosomal dominant epilepsy with auditory features (OMIM 600512) is 
+characterised by focal seizures with distinctive auditory auras and/or ictal 
+aphasia. We describe a 17-year-old girl with recurrent attacks of ictal aphasia 
+and rare nocturnal convulsions. She had a four-generation paternal family 
+history of epilepsy. Her father and aunt perceived bells ringing at the onset of 
+seizures. Sequence analysis of the leucine-rich glioma-inactivated 1 (LGI1) gene 
+identified a novel heterozygous variant in the proband and her father. 
+LGI1-related genetic epilepsy has a benign clinical course with a favourable 
+response to anti-seizure medications. Auditory or vertiginous seizures may be 
+mistaken for peripheral audio-vestibular symptoms, while complex auditory ictal 
+symptoms may be misattributed to primary psychiatric disorders. Recognising this 
+distinctive inherited syndrome should prompt targeted analysis of the LGI1 gene.
+
+© Author(s) (or their employer(s)) 2022. No commercial re-use. See rights and 
+permissions. Published by BMJ.
+
+DOI: 10.1136/practneurol-2022-003366
+PMID: 35354661 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing interests: None declared.
+
+
+12. Epilepsia. 1998 Apr;39(4):442-7. doi: 10.1111/j.1528-1157.1998.tb01398.x.
+
+History of "epileptic vertigo": its medical, social, and forensic problems.
+
+Bladin PF(1).
+
+Author information:
+(1)Comprehensive Epilepsy Program, Austin Hospital, Melbourne, Victoria, 
+Australia.
+
+Comment in
+    Epilepsia. 1999 Aug;40(8):1168-9. doi: 10.1111/j.1528-1157.1999.tb00837.x.
+
+We traced the history of the association of vertigo with the condition of 
+epilepsy through the ages. In ancient times, vertigo was closely linked with 
+epilepsy; indeed, it was believed to be the harbinger of chronic seizures. With 
+the advent of modern scientific study of epilepsy initiated by the French in the 
+18th and 19th centuries, vertigo, not yet associated with disease of the inner 
+ear or vestibular connections, assumed a specific role in the clinical gradation 
+of seizure entities. It was believed to be the mildest form of epilepsy. Later, 
+with the establishment of the conceptual linkage of "larval" or "masked" 
+epilepsy with outbursts of violence, "epileptic vertigo" was considered the 
+trigger for potentially lethal behavior and thus assumed a much-feared 
+reputation. Evidence for this abounds in the medical, legal, and even the 
+popular literature at the end of the 19th century. The role of vertigo and its 
+epileptic associations occupied the attention of most of the pioneer workers in 
+epileptology of that era, and it was finally agreed that as a symptom the inner 
+ear rather than epilepsy underlay its causation. Even today, epilepsy and 
+vertigo are conceptually associated, sometimes erroneously.
+
+DOI: 10.1111/j.1528-1157.1998.tb01398.x
+PMID: 9578036 [Indexed for MEDLINE]
+
+
+13. J Clin Neurol. 2020 Apr;16(2):341-343. doi: 10.3988/jcn.2020.16.2.341.
+
+Epileptic Vertigo and Nystagmus in Cerebral Hemiatrophy Syndrome.
+
+Lee ES(1), Kim KT(2), Lee TK(1), Moon HJ(3).
+
+Author information:
+(1)Department of Neurology, Soonchunhyang University College of Medicine, 
+Bucheon, Korea.
+(2)Department of Neurology, Keimyung University Dongsan Medical Center, Daegu, 
+Korea.
+(3)Department of Neurology, Soonchunhyang University College of Medicine, 
+Bucheon, Korea. moonhyejin21@gmail.com.
+
+DOI: 10.3988/jcn.2020.16.2.341
+PMCID: PMC7174109
+PMID: 32319257
+
+Conflict of interest statement: The authors have no potential conflicts of 
+interest to disclose.
+
+
+14. Neurology. 2000 Dec 26;55(12):1906-8. doi: 10.1212/wnl.55.12.1906.
+
+Epileptic vertigo: evidence for vestibular representation in human frontal 
+cortex.
+
+Kluge M(1), Beyenburg S, Fernández G, Elger CE.
+
+Author information:
+(1)Department of Epileptology, University of Bonn Medical Center, Bonn, Germany.
+
+The authors report a 5-year-old boy with episodes of epileptic rotational 
+clockwise vertigo without nystagmus. Video-EEG monitoring showed a left 
+frontocentral onset of epileptic discharges accompanied by complaints of 
+vertigo. MRI showed a small low-grade astrocytoma in the left frontal middle 
+gyrus. After lesionectomy, vertiginous seizures ceased. The patient's vertigo 
+seems to be induced by epileptic discharges in a vestibular representation area 
+within the frontal cortex.
+
+DOI: 10.1212/wnl.55.12.1906
+PMID: 11134394 [Indexed for MEDLINE]
+
+
+15. J Neurol. 2025 Feb 11;272(3):188. doi: 10.1007/s00415-025-12913-8.
+
+Vestibular paroxysmia: a systematic review.
+
+Dieterich M(1)(2), Brandt T(3).
+
+Author information:
+(1)German Center for Vertigo and Balance Disorders, University Hospital, 
+Ludwig-Maximilians University, Marchioninistrasse 15, 81377, Munich, Germany. 
+Marianne.Dieterich@med.uni-muenchen.de.
+(2)Department of Neurology, LMU University Hospital, Munich, Germany. 
+Marianne.Dieterich@med.uni-muenchen.de.
+(3)German Center for Vertigo and Balance Disorders, University Hospital, 
+Ludwig-Maximilians University, Marchioninistrasse 15, 81377, Munich, Germany.
+
+The key symptoms of vestibular paroxysmia (VP) due to neurovascular 
+cross-compression (classical VP) or compression of the eighth nerve by 
+space-occupying cerebellar-pontine angle processes (secondary VP) are frequent 
+short attacks of vertigo and dizziness with unsteadiness which last seconds to 
+minutes. They can be accompanied by unilateral auditory symptoms such as 
+tinnitus or hyperacusis. Head movements and hyperventilation can induce 
+nystagmus and VP attacks that most often occur spontaneously. VP is diagnosed in 
+3% of patients in a tertiary vertigo care center and very rarely affects 
+children. The mean age of first appearance is 47 to 51 years with equal sex 
+distribution. A combination of high-resolution MRI sequences (with constructive 
+interference in steady-state/fast imaging employing steady-state, 3D-CISS/ 
+FIESTA) of the cerebello-pontine may support the diagnosis although the 
+beneficial treatment with sodium channel blockers is the most reliable clinical 
+sign for classical VP, secondary VP and idiopathic VP (without verification of a 
+causative pathology). Because of the frequency, shortness, and audiovestibular 
+symptomatology of the attacks, the differential diagnosis to other conditions 
+such as paroxysmal brainstem attacks, vestibular epilepsy, rotational vertebral 
+artery compression syndrome or "near"-narrowed internal auditory canal syndrome 
+is only relevant in exceptional cases. However, imaging of the posterior fossa 
+including the inner ear is mandatory to distinguish between classical, secondary 
+and idiopathic VP forms. Randomized controlled trials for medical treatment are 
+still needed. Practical therapy of choice is medical treatment with sodium 
+channel blockers (carbamazepine, oxcarbazepine, lacosamide). A microsurgical 
+decompression is effective in secondary VP but is the ultimate therapy in cases 
+with classical or idiopathic VP when medication is not tolerated.
+
+© 2025. The Author(s).
+
+DOI: 10.1007/s00415-025-12913-8
+PMCID: PMC11814022
+PMID: 39932594 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declarations. Conflict of interest: The authors 
+report no conflicts of interest.
+
+
+16. J Vet Intern Med. 2024 May-Jun;38(3):1591-1597. doi: 10.1111/jvim.17046. Epub
+ 2024 Mar 21.
+
+Clinical features and outcome of 10 dogs with suspected idiopathic vestibular 
+epilepsy.
+
+Al Kafaji T(1), Tocco F(1), Okonji S(2), Gallucci A(1).
+
+Author information:
+(1)Veterinary Neurological Center "La Fenice", Selargius, Italy.
+(2)Department of Veterinary Medical Sciences, University of Bologna, Bologna, 
+Emilia-Romagna, Italy.
+
+BACKGROUND: In humans, vestibular epilepsy (VE) is described as focal seizures 
+with transient signs of vestibular disease. In dogs, 2 cases of vestibular 
+episodes, called vestibular paroxysmia, are reported.
+HYPOTHESIS/OBJECTIVES: The objective of this study was to define the clinical 
+features, phenotypical manifestation, and outcome of suspected VE in dogs.
+ANIMALS: Ten dogs with recurrent vestibular episodes.
+METHODS: Retrospective study. Medical records between 2009 and 2023 were 
+reviewed, and dogs with a normal neurological examination, a history of 
+transient signs of vestibular disease, absence of abnormalities detected on 
+blood exams and brain magnetic resonance imaging (MRI) or computed tomography 
+(CT), besides a minimum 10-month follow-up were included. Clinical improvement 
+was defined as a ≥50% reduction in frequency or the cessation of clinical signs 
+after the onset of antiseizure medications (ASMs).
+RESULTS: Pugs were the most prevalent breed (5/10; 50%). In 2 cases, additional 
+generalized tonic-clonic (GTC) seizures were reported. MRI exam was performed in 
+most cases (9/10; 90%), whereas 1 dog underwent a CT scan (1/10; 10%). 
+Electroencephalography (EEG) was carried out in 3 dogs that showed interictal 
+spikes in the fronto-temporal and fronto-parietal areas. All cases received 
+ASMs, with clinical improvement in 10/10 dogs (100%).
+CONCLUSION AND CLINICAL IMPORTANCE: The presence of GTC seizures, EEG interictal 
+spikes, and responsiveness to ASMs supported the hypothesis of an epileptic 
+origin of vestibular episodes and thus the existence of VE in these dogs, with a 
+presumed idiopathic cause and apparent favorable outcome.
+
+© 2024 The Authors. Journal of Veterinary Internal Medicine published by Wiley 
+Periodicals LLC on behalf of American College of Veterinary Internal Medicine.
+
+DOI: 10.1111/jvim.17046
+PMCID: PMC11099704
+PMID: 38514172 [Indexed for MEDLINE]
+
+Conflict of interest statement: Authors declare no conflict of interest.
+
+
+17. Epileptic Disord. 2021 Apr 1;23(2):397-401. doi: 10.1684/epd.2021.1266.
+
+Temporal-parietal-occipital epilepsy in GEFS+ associated with SCN1A mutation.
+
+Riva A(1), Coppola A(2), Balagura G(3), Scala M(3), Iacomino M(4), Marchese 
+F(1), Amadori E(1), Lattanzi S(5), Meo R(6), Striano S(2), Salpietro V(3), Zara 
+F(7), Minetti C(3), Striano P(3), Bilo L(2).
+
+Author information:
+(1)Pediatric Neurology and Muscular Diseases Unit, IRCCS "G. Gaslini" Institute, 
+Genova, Italy.
+(2)Department of Neuroscience, Reproductive and Odontostomatological Sciences, 
+Federico II University, Napoli, Italy.
+(3)Pediatric Neurology and Muscular Diseases Unit, IRCCS "G. Gaslini" Institute, 
+Genova, Italy, Department of Neurosciences, Rehabilitation, Ophthalmology, 
+Genetics, Maternal and Child Health, University of Genoa, Italy.
+(4)Unit of Medical Genetics, IRCCS Giannina Gaslini Institute, Genova, Italy.
+(5)Neurological Clinic, Department of Experimental and Clinical Medicine, Marche 
+Polytechnic University, Ancona, Italy.
+(6)Neurology Outpatients Service, Naples Local Health Unit, Napoli, Italy.
+(7)Department of Neurosciences, Rehabilitation, Ophthalmology, Genetics, 
+Maternal and Child Health, University of Genoa, Italy, Unit of Medical Genetics, 
+IRCCS Giannina Gaslini Institute, Genova, Italy.
+
+Most families with genetic epilepsy with febrile seizures plus show a mutation 
+in the sodium channel alpha 1 subunit gene, however, but there is much 
+phenotypic heterogeneity and focal epilepsy remains relatively rare. Here, we 
+report a family with electroclinical features indicative of 
+temporal-parietal-occipital carrefour epilepsy with common occurrence of 
+post-ictal migraine. We studied a four-generation family including nine affected 
+subjects by means of EEG and MRI. Genetic testing was performed by targeted 
+re-sequencing (gene panel). In most patients, seizure semiology included 
+cognitive, autonomic, and emotional symptoms, eventually evolving towards 
+sensory visual phenomena. Focal sensory vestibular seizures and changes in body 
+perception were also reported in some cases. Post-ictal migraine was common, 
+occurring in five out of the six (83%) epilepsy patients. A missense mutation 
+(c.1130 G>A; p.R377Q) affecting the S5-S6 segment (pore region) of the sodium 
+channel alpha 1 subunit was identified in all affected and four unaffected 
+subjects. Temporal-parietal-occipital carrefour epilepsy is part of the genetic 
+epilepsy with febrile seizures plus spectrum. The electroclinical features in 
+this family support the involvement of a genetically impaired neural network. 
+High prevalence of post-ictal migraine suggests the role of posterior brain 
+areas in the clinical expression of this gene defect.
+
+DOI: 10.1684/epd.2021.1266
+PMID: 33851920 [Indexed for MEDLINE]
+
+
+18. J Neurol Neurosurg Psychiatry. 2014 Feb;85(2):143-7. doi: 
+10.1136/jnnp-2012-303520. Epub 2013 Jan 11.
+
+Is there anything distinctive about epileptic deja vu?
+
+Warren-Gash C(1), Zeman A.
+
+Author information:
+(1)Research Department of Infection & Population Health, University College 
+London, , London, UK.
+
+Comment in
+    J Neurol Neurosurg Psychiatry. 2014 Feb;85(2):132. doi: 
+10.1136/jnnp-2012-303876.
+
+BACKGROUND: Déjà vu can occur as an aura of temporal lobe epilepsy and in some 
+psychiatric conditions but is also common in the general population. It is 
+unclear whether any clinical features distinguish pathological and physiological 
+forms of déjà vu.
+METHODS: 50 epileptic patients with ictal déjà vu, 50 non-epileptic patients 
+attending general neurology clinics and 50 medical students at Edinburgh 
+University were recruited. Data were collected on demographic factors, the 
+experience of déjà vu using a questionnaire based on Sno's Inventory for Déjà Vu 
+Experiences Assessment, symptoms of anxiety and depression using the Hospital 
+Anxiety and Depression Scale as well as seizure characteristics, anti-epileptic 
+medications, handedness, EEG and neuroimaging findings for epileptic patients.
+RESULTS: 73.5% of neurology patients, 88% of students and (by definition) all 
+epilepsy patients had experienced déjà vu. The experience of déjà vu itself was 
+similar in the three groups. Epileptic déjà vu occurred more frequently and 
+lasted somewhat longer than physiological déjà vu. Epilepsy patients were more 
+likely to report prior fatigue and concentrated activity, associated 
+derealisation, olfactory and gustatory hallucinations, physical symptoms such as 
+headaches, abdominal sensations and fear. After controlling for study group, 
+anxiety and depression scores were not associated with déjà vu frequency.
+CONCLUSIONS: Déjà vu is common and qualitatively similar whether it occurs as an 
+epileptic aura or normal phenomenon. However ictal déjà vu occurs more 
+frequently and is accompanied by several distinctive features. It is 
+distinguished primarily by 'the company it keeps'.
+
+DOI: 10.1136/jnnp-2012-303520
+PMID: 23315620 [Indexed for MEDLINE]
+
+
+19. J Med Case Rep. 2014 Dec 8;8:414. doi: 10.1186/1752-1947-8-414.
+
+Persistent psychogenic déjà vu: a case report.
+
+Wells CE(1), Moulin CJ, Ethridge P, Illman NA, Davies E, Zeman A.
+
+Author information:
+(1)Department of Psychology, Sociology and Politics, Sheffield Hallam 
+University, Sheffield SD10 2BQ, UK. c.e.wells@shu.ac.uk.
+
+INTRODUCTION: Déjà vu is typically a transient mental state in which a novel 
+experience feels highly familiar. Although extensively studied in relation to 
+temporal lobe epilepsy as part of simple partial seizures, déjà vu has been less 
+studied in other clinical populations. A recent review of temporal lobe epilepsy 
+suggested a possible link between clinical levels of anxiety and debilitating 
+déjà vu, indicating further research is required. Here, for the first time in 
+the literature, we present a case study of a young man with anxiety and 
+depersonalisation who reported experiencing persistent and debilitating déjà vu. 
+This report therefore adds to the limited literature on the relationship between 
+anxiety and déjà vu.
+CASE PRESENTATION: A 23-year-old White British man presented with a form of 
+persistent déjà vu in 2010, approximately 3 years since symptom onset. He 
+reported a history of anxiety and experiencing feelings of depersonalisation. 
+Neurological assessment (electroencephalogram and magnetic resonance imaging) 
+did not indicate any abnormalities. We assessed his recognition memory with a 
+task used in patients with dementia who report similar experiences but lack 
+awareness of their falseness.
+CONCLUSIONS: Our case's memory performance was more conservative than controls 
+but did not indicate a memory deficit. Unlike other patients with chronic déjà 
+vu (for example, in dementia), he is fully aware of the false nature of his déjà 
+vu and this presumably leads to his intact recognition memory performance. We 
+suggest that his persistent déjà vu is psychogenic and conclude that déjà vu 
+should be further studied in psychiatric disorders.
+
+DOI: 10.1186/1752-1947-8-414
+PMCID: PMC4295571
+PMID: 25482434 [Indexed for MEDLINE]
+
+
+20. Epilepsy Res Treat. 2012;2012:539567. doi: 10.1155/2012/539567. Epub 2012 Mar
+ 20.
+
+Déjà experiences in temporal lobe epilepsy.
+
+Illman NA(1), Butler CR, Souchay C, Moulin CJ.
+
+Author information:
+(1)Leeds Memory Group, Institute of Psychological Sciences, University of Leeds, 
+Leeds LS2 9JT, UK.
+
+Historically, déjà vu has been linked to seizure activity in temporal lobe 
+epilepsy, and clinical reports suggest that many patients experience the 
+phenomenon as a manifestation of simple partial seizures. We review studies on 
+déjà vu in epilepsy with reference to recent advances in the understanding of 
+déjà vu from a cognitive and neuropsychological standpoint. We propose a 
+decoupled familiarity hypothesis, whereby déjà vu is produced by an erroneous 
+feeling of familiarity which is not in keeping with current cognitive 
+processing. Our hypothesis converges on a parahippocampal dysfunction as the 
+locus of déjà vu experiences. However, several other temporal lobe structures 
+feature in reports of déjà vu in epilepsy. We suggest that some of the 
+inconsistency in the literature derives from a poor classification of the 
+various types of déjà experiences. We propose déjà vu/déjà vécu as one way of 
+understanding déjà experiences more fully. This distinction is based on current 
+models of memory function, where déjà vu is caused by erroneous familiarity and 
+déjà vécu by erroneous recollection. Priorities for future research and clinical 
+issues are discussed.
+
+DOI: 10.1155/2012/539567
+PMCID: PMC3420423
+PMID: 22957231
+
+
+21. Nervenarzt. 2001 Dec;72(12):946-9. doi: 10.1007/s001150170008.
+
+[Dentistry and epilepsy].
+
+[Article in German]
+
+Pick L(1), Bauer J.
+
+Author information:
+(1)Klinik und Poliklinik für Epileptologie, Universitätsklinikum Bonn, 
+Sigmund-Freud-Strasse 25, 53105 Bonn.
+
+Epileptic seizures are the third most common medical incident in dental 
+surgeries. Dentists should ask patients about a history of epilepsy and should 
+know how to manage an epileptic seizure. Falls caused by seizures increase the 
+risk of dental injuries, and fixed dental replacements (e.g., tooth implants) 
+are recommended to reduce the risk of aspiration. Phenytoin induces gingival 
+hyperplasia in 50% to 60% of patients, treatment options include a switch to 
+alternative anticonvulsant drugs and improved dental hygiene. In addition to 
+conventional dental care, the use of electric toothbrushes and the application 
+of chlorhexidine and regular professional dental cleaning may prevent the 
+development of gingival hyperplasia. Local anaesthetic agents without added 
+adrenalin should be chosen (e.g., Mepivacain and Articain). There are case 
+reports of reflex epileptic seizures caused by (prolonged) brushing of teeth.
+
+DOI: 10.1007/s001150170008
+PMID: 11789440 [Indexed for MEDLINE]
+
+
+22. Neuropathology. 2007 Dec;27(6):585-93. doi: 10.1111/j.1440-1789.2007.00793.x.
+
+Neuroimaging of epilepsy.
+
+Maehara T(1).
+
+Author information:
+(1)Neurosurgery, Department of Brain Medical Science, Tokyo Medical and Dental 
+University, Tokyo, Japan. maehara.nsrg@tmd.ac.jp
+
+It can sometimes be difficult, when examining surgical specimens, to detect 
+underlying pathological abnormalities that may account for disordered electrical 
+activity. For accurate diagnosis, neuropathologists and clinicians need to share 
+common preoperative information about resected brain tissue. Our group has been 
+able to use structural, functional, and electrophysiological neuroimaging 
+techniques to visualize epileptogenic areas preoperatively. MRI is the most 
+sensitive and useful examination to demonstrate structural abnormalities in 
+patients with partial or localization-related epilepsy. Temporal lobe epilepsy, 
+neoplastic lesions, vascular lesions, and developmental anomaly can all be 
+surgically corrected under favorable circumstances. Functional neuroimaging by 
+positron emission tomography (PET) and single-photon emission computed 
+tomography (SPECT) are useful tools for detecting epileptic foci. PET and SPECT 
+demonstrate subtle functional changes related to epilepsy that ultimately may 
+enable the detection of epileptogenic areas invisible to MRI. PET/SPECT images 
+coregistered to MRI and statistical parametric mappings are of more value for 
+detecting than PET/SPECT images alone. Electrophysiological neuroimaging with 
+analytical software is very useful for visually understanding epileptogenic 
+phenomena. Computerized voltage topographic mappings overlapped on 
+three-dimensional MRI with multichannel electrodes visually demonstrate ictal 
+onset areas and seizure propagation. A new method of multimodal image-guided 
+intervention enables the detection of epileptogenic areas by 
+electrocorticography, PET images, and MRI during epilepsy surgery. 
+Neuropathologists using this method can collect precise structural, functional, 
+and electrophysiological findings on surgical specimens. Neuroimaging of 
+epilepsy is useful for visually clarifying structural, functional, and 
+electrophysiological information on epilepsy patients. This approach is key for 
+diagnosing the background pathological abnormalities of resected tissue.
+
+DOI: 10.1111/j.1440-1789.2007.00793.x
+PMID: 18021381 [Indexed for MEDLINE]
+
+
+23. No To Shinkei. 2007 Feb;59(2):147-56.
+
+[Newer antiepileptic drugs].
+
+[Article in Japanese]
+
+Matsuura M(1).
+
+Author information:
+(1)Section of Biofunctional Informatics, Graduate School of Allied Health 
+Sciences, Tokyo Medical and Dental University, 1 5 45 Yushima, Bunkyo-ku, Tokyo 
+113 8519, Japan.
+
+Ten newer antiepileptic drugs have been developed since 1990s. These drugs have 
+wider therapeutic spectra, fewer side-effects, and lesser drug-to-drug 
+interactions compared with the older typical antiepileptic drugs. Among them, 
+zonisamide was developed in Japan and has been used from 1989. Gabapentin was at 
+length approved in 2006. The other newer antiepileptic drugs are not approved 
+yet in Japan. Felbamate can not be used in Europe because it may induce lethal 
+hepatic toxicity and aplastic anemia. Vigabatrin is not approved in USA because 
+it may induce permanent visual field deficit. The USA guideline for epilepsy 
+treatment recommends that patients with newly diagnosed epilepsy can be treated 
+with gabapentin, lamotrigine, topiramate, and oxcarbazepine. In contrast, based 
+on epilepsy treatment guideline in England, newer antiepileptic drugs are 
+considered only when patients with newly diagnosed epilepsy are unable to use 
+the older antiepileptic drugs for some reasons. All newer antiepileptic drugs 
+are used for intractable partial epilepsies, and lamotrigine and topiramate can 
+also be used for idiopathic generalized epilepsies. The response rate (seizure 
+reduction rate with 50% or more) and drop-out rate are overlapping among all 
+newer antiepileptic drugs. Gabapentin, levetiracetam, and pregabalin are 
+eliminated from kidney, and they had no drug-to-drug interactions and can be 
+titrated rapidly. The serum concentration of lamotrigine is decreased with 
+co-administration of hepatic enzyme inducing drugs and is increased with 
+co-administration of valproic acid. Hypersensitivity reactions are rare with 
+gavapentin, levetiracetam, topiramate, and tiagabin. Psychoses are reported to 
+be induced with zonisamide, however, they can be induced with the other newer 
+drugs (topiramate, levetiracetam, etc.). Drug-induced psychiatric symptoms, 
+especially depression, may be often underdiagnosed. Many of these newer drugs 
+(gabapentine, lamotrigine, levetiracetam, oxycarbazepine, etc.) have effects on 
+chronic neuropathic pain. Some newer drugs show mood stabilizing effects 
+(lamotrigine, oxycarbazepine, etc.), or antianxiety effect (gabapentin, 
+topiramate, levetiracetam, pregavalin, etc.). Wide range of action to central 
+nervous system of these newer antiepileptic drugs may serve not only for 
+clinical seizure suppression, but also for neuroprotection.
+
+PMID: 17315756 [Indexed for MEDLINE]
+
+
+24. Epilepsy Behav. 2020 Sep;110:107174. doi: 10.1016/j.yebeh.2020.107174. Epub
+2020  Jun 9.
+
+Dental health in persons with disability.
+
+Devinsky O(1), Boyce D(2), Robbins M(3), Pressler M(4).
+
+Author information:
+(1)Comprehensive Epilepsy Center, Department of Neurology, NYU Langone School of 
+Medicine, New York, NY 10010, United States of America. Electronic address: 
+od4@nyu.edu.
+(2)Johns Hopkins School of Medicine, 1830 E. Monument Street, Baltimore, MD 
+21205, United States of America. Electronic address: dboyce3@jhu.edu.
+(3)Oral and Maxillofacial Pathology, Radiology and Medicine, NYU College of 
+Dentistry, Room 1B Dental Center, 345 First Avenue, New York, NY 10010, United 
+States of America. Electronic address: miriam.robbins@nyu.edu.
+(4)Department of Neurology, NYU Langone School of Medicine, New York, NY 10010, 
+United States of America.
+
+Systemic and structural barriers limit dental health for individuals with 
+special healthcare needs (SHCN), who have poorer dental hygiene, higher rates of 
+dental disorders, and less access to oral care. We aimed to understand these 
+barriers directly from the patient and caregiver population as well as review 
+the literature on oral health of individuals with SHCN. We reviewed the 
+literature on individuals and caregivers of those with SHCN to identify barriers 
+to dental healthcare faced by these individuals. We focused on clinical and 
+educational interventions to support clinicians treating this population. For 
+the literature review, PubMed, Google, and Google Scholar were searched. We also 
+relied upon the knowledge gained during the course of routine clinical care and 
+patient advocacy activities. Published manuscripts were searched for the 
+following Medical Subject Heading (MeSH) term: "Dental Care for Disabled" and 
+the following subheading: pharmacology, adverse effects, ethics, methods, 
+standards, and therapy. Relatively few dentists have formal training on caring 
+for those with SHCN. Barriers faced by these individuals include accessibility, 
+comorbidities, communication challenges, and barriers to home oral hygiene. 
+Strong care coordination and communication between dentists, caregivers, and 
+other providers is essential for positive outcomes. Our current dental 
+healthcare system has failed to meet the needs of those with SHCN. The comfort 
+and dignity of the patient are of paramount importance.
+
+Copyright © 2020 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.yebeh.2020.107174
+PMID: 32531727 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest This research 
+did not receive any specific grant from funding agencies in the public, 
+commercial, or not-for-profit sectors. Orrin Devinsky has financial interests 
+(stock options, investment, advisory board positions, and/or consulting 
+arrangements) with the following business entities: Privateer Holdings, Tilray, 
+Inc., Empatica, Tevard, Engage, Receptor Life Sciences, Egg Rock/Papa & Barkley, 
+RETTCO, PAIRNOMIX, Greenwich Biosciences, and Zogenix. He is a noncompensated 
+scientific advisory board member of the following groups: Sudden Unexplained 
+Death in Children Foundation, KBG Foundation, Tuberous Sclerosis Alliance, Dup15 
+Alliance, Epilepsy Foundation SUDEP Institute, CDKL5 Program of Excellence, 
+KCNQ2 Cure Alliance, CURE DHPS, HNRNPU Foundation, KBG Foundation, and Finding A 
+Cure for Epilepsy and Seizures. Danielle Boyce has no current financial 
+conflicts of interest but previously worked as a consultant for Lundbeck 
+Pharmaceuticals and Eton Pharmaceuticals. She currently serves as an unpaid 
+scientific advisor and data analyst to the Gould Syndrome Foundation and COPD 
+Foundation. The other authors have no competing interests to report.
+
+
+25. Diagnostics (Basel). 2023 Sep 18;13(18):2974. doi:
+10.3390/diagnostics13182974.
+
+Temporal Stability of Ciliary Beating Post Nasal Brushing, Modulated by Storage 
+Temperature.
+
+Bricmont N(1)(2), Bonhiver R(1)(2), Benchimol L(3), Louis B(4), Papon JF(4)(5), 
+Monseur J(6), Donneau AF(6), Moermans C(1)(7), Schleich F(1)(7), Calmès D(7), 
+Poirrier AL(3), Louis R(1)(7), Seghaye MC(8), Kempeneers C(1)(2).
+
+Author information:
+(1)Pneumology Laboratory, I3 Group, GIGA Research Center, University of Liège, 
+4000 Liège, Belgium.
+(2)Division of Respirology, Department of Pediatrics, University Hospital Liège, 
+4000 Liège, Belgium.
+(3)Department of ENT, University Hospital Liège, 4000 Liège, Belgium.
+(4)Institut Mondor de Recherche Biomédicale, INSERM-UPEC UMR 955, CNRS ERL7000, 
+94010 Créteil, France.
+(5)ENT Department, Assistance Publique-Hôpitaux de Paris (AP-HP), Université 
+Paris-Saclay, Hôpital Bicêtre, 94270 Le Kremlin-Bicêtre, France.
+(6)Biostatistics and Research Method Center-Public Health Department, University 
+of Liège, 4000 Liège, Belgium.
+(7)Department of Pneumology, University Hospital Liège, 4000 Liège, Belgium.
+(8)Division of Cardiology, Department of Pediatrics, University Hospital Liège, 
+University of Liège, 4000 Liège, Belgium.
+
+Primary ciliary dyskinesia is a heterogeneous, inherited motile ciliopathy in 
+which respiratory cilia beat abnormally, and some ultrastructural ciliary 
+defects and specific genetic mutations have been associated with particular 
+ciliary beating alterations. Ciliary beating can be evaluated using digital 
+high-speed videomicroscopy (DHSV). However, normal reference values, essential 
+to assess ciliary beating in patients referred for a PCD diagnostic, vary 
+between centres, as minor variations in protocols might influence ciliary 
+beating. Consequently, establishment of normal values is essential for each PCD 
+diagnostic centre. We aimed to evaluate whether delay after sampling, and 
+temperature for conservation of respiratory ciliated samples, might modify 
+assessments of ciliary beating. In total, 37 healthy nasal brushing samples of 
+respiratory ciliated epithelia were collected. Video sequences were recorded at 
+37 °C immediately using DHSV. Then, the samples were divided and conserved at 4 
+°C or at room temperature (RT). Ciliated beating edges were then recorded at 37 
+°C, at 3 h and at 9 h post sampling. In six samples, recordings were continued 
+up to 72 h after sampling. Ciliary beating was assessed manually by ciliary beat 
+frequency (CBFM) and ciliary beat pattern (CBP). A semi-automatic software was 
+used for quantitative analysis. Both CBF and CBP evaluated manually and by a 
+semi-automated method were stable 9 h after sampling. CBFM was higher when 
+evaluated using samples stored at RT than at 4 °C. CBP and the semi-automated 
+evaluation of ciliary beating were not affected by storage temperature. When 
+establishing normal references values, ciliary beating can be evaluated at 37 °C 
+up to 9 h after nasal brushing, but the storage temperature modifies ciliary 
+beating and needs to be controlled.
+
+DOI: 10.3390/diagnostics13182974
+PMCID: PMC10527713
+PMID: 37761341
+
+Conflict of interest statement: N.B., R.B., L.B., B.L., JF.P., J.M., AF.D., 
+C.M., D.C., and MC.S. have no conflict to declare. AL.P. received speaker and 
+consultant honoraria from GSK and Sanofi. R.L. and F.S. received educational and 
+research grants from GSK, AstraZeneca, and Chiesi; received consulting fees from 
+GSK and AstraZeneca (national and international advisory boards); and received 
+lecture fees from GSK, AstraZeneca, and Chiesi. F.S. received lecture fees from 
+TEVA. C.K. received consulting fees from Sanofi (international advisory board). 
+The funders had no role in the design of the study; in the collection, analyses, 
+or interpretation of data; in the writing of the manuscript; or in the decision 
+to publish the results.
+
+
+26. ORL J Otorhinolaryngol Relat Spec. 1998 Jul-Aug;60(4):202-5. doi: 
+10.1159/000027594.
+
+Ciliary beat frequency, olfaction and endoscopic sinus surgery.
+
+Abdel-Hak B(1), Gunkel A, Kanonier G, Schrott-Fischer A, Ulmer H, Thumfart W.
+
+Author information:
+(1)ENT Department, Innsbruck University, Austria.
+
+We assessed prospectively changes in olfaction and ciliary beat frequency (CBF) 
+after functional endoscopic sinus surgery (FESS) in 70 patients with chronic 
+sinusitis. CBF was measured by the microscopic-photometry technique 2, 4 and 6 
+months after FESS. Olfaction was evaluated by the Erlangener Smell 
+Identification Test. Preoperative CBF was markedly reduced due to the infectious 
+process. CBF was significantly improved (p < 0.001), reaching normal values 6 
+months postoperatively despite the endoscopic examination revealing normal nasal 
+mucosa at around 3 months. The pattern of improvement of CBF was linear being 
+more rapid between months 4 and 6. After operation olfactory-impaired patients 
+were improved subjectively and objectively (p < 0.001 and p = 0.003). We 
+conclude that impaired olfactory ability and CBF are significantly improved 
+after FESS, and FESS demands longer postoperative follow-up periods for at least 
+6 months even if the clinical evaluations were normal.
+
+DOI: 10.1159/000027594
+PMID: 9646307 [Indexed for MEDLINE]
+
+
+27. Eur Arch Otorhinolaryngol. 1998;255(3):135-7. doi: 10.1007/s004050050029.
+
+Ciliary beat frequency of human sphenoid sinus mucosa after cryopreservation.
+
+Boek WM(1), Graamans K, Huizing EH.
+
+Author information:
+(1)Department of Otorhinolaryngology, University Hospital Utrecht, The 
+Netherlands.
+
+In vitro studies of human ciliary activity require relatively large quantities 
+of specimens of healthy ciliated epithelium. For this reason we investigated 
+whether cryopreserved healthy mucosa taken from the sphenoid sinus during 
+pituitary surgery would meet the demands of this type of study. The sinus mucosa 
+from ten patients was immersed in two different cryopreservatives. One solution 
+contained 10% dimethylsulfoxide (DMSO) as cryoprotector. The other contained 
+glycerol as a part of human sperm preservation medium (HSPM). The ciliary beat 
+frequency (CBF) was measured sequentially by a photoelectrical method: when 
+specimens were fresh and then at intervals of 1 week, 1 month and 3 months after 
+cryopreservation in liquid nitrogen and thawing. Mean CBF values recorded after 
+thawing did not differ significantly from the values measured before 
+cryopreservation. Prior to cryopreservation and after thawing, CBF did not 
+change during a period of 4 h. Epithelia preserved in DMSO demonstrated that the 
+low mean CBF (5.4 Hz) found was caused by a reversible ciliostatic effect of the 
+medium. After thawing and rinsing with a neutral medium, CBF showed normal 
+values. We conclude that sphenoid sinus mucosa is an appropriate source of 
+ciliated mucosa for in vitro experiments. Since non-pathological ciliated 
+epithelium can be maintained in a "mucosa bank," our finding makes further 
+studies of CBF of normal human respiratory epithelium in vitro a realistic goal.
+
+DOI: 10.1007/s004050050029
+PMID: 9561860 [Indexed for MEDLINE]
+
+
+28. Laryngoscope. 2004 Aug;114(8):1431-4. doi: 10.1097/00005537-200408000-00022.
+
+Effects of long-term nasal continuous positive airway pressure therapy on 
+morphology, function, and mucociliary clearance of nasal epithelium in patients 
+with obstructive sleep apnea syndrome.
+
+Bossi R(1), Piatti G, Roma E, Ambrosetti U.
+
+Author information:
+(1)Laboratory of Sleep Respiratory Disorders, Institute of Respiratory Diseases, 
+University of Milan, Ospedale Maggiore Policlinico, Istituto di Rico-vero e Cura 
+a Carattere Scientifico, Milan, Italy. roberto-bossi@libero.it
+
+OBJECTIVES/HYPOTHESIS: The objective was to investigate the possible 
+modification of nasal mucosa function and mucociliary clearance in a group of 
+patients with severe obstructive sleep apnea syndrome receiving mechanical 
+ventilation with long-term nasal continuous positive airway pressure (n-CPAP), 
+without nasal diseases.
+STUDY DESIGN: The study design was experimental. Eight (six male and two female) 
+nonsmoker patients were selected on the basis of two sleep questionnaires, were 
+identified as needing n-CPAP therapy, and showed normal values of mucociliary 
+transport time, ciliary beat frequency, and anterior rhinomanometry.
+METHODS: After a full polysomnographic examination, the authors recorded 
+respiratory disturbance index (RDI), apnea/hypopnea index, nadir arterial oxygen 
+saturation, and sleep stage. Every patient underwent pulmonary function test; 
+arterial blood gas analysis; chest radiography; electrocardiography; ear, nose, 
+and throat evaluation with rhinoscopy; anterior rhinomanometry; a saccharine 
+test to measure the mucociliary transport time; and a brushing of nasal 
+epithelium for study of ciliary beat frequency. All patients underwent 
+polysomnographic examination in basal condition with overnight n-CPAP (without 
+humidifier) and repeated this examination after 1 and 6 months with Auto CPAP 
+(Autoset Res Care, Sidney, Australia) to titrate n-CPAP pressure and measure the 
+new respiratory disturbance index.
+RESULTS: The mean basal respiratory disturbance index (number of respiratory 
+events during sleep per hour of recording time) was 53.7 +/- 21.5 events/h; 
+after 6 months of n-CPAP therapy (mean value, 7.5 +/- 0.7 cm H2O) the 
+respiratory disturbance index was 5.7 +/- 3.76 events/h. Values for nasal 
+resistance, mucociliary transport time, and ciliary beat frequency were normal 
+before and after the ventilatory treatment.
+CONCLUSION: In the study group of patients with severe obstructive sleep apnea 
+syndrome, the nocturnal use of n-CPAP without humidifier did not modify the 
+function and mucociliary clearance of nasal epithelium.
+
+DOI: 10.1097/00005537-200408000-00022
+PMID: 15280722 [Indexed for MEDLINE]
+
+
+29. Am J Otolaryngol. 2014 May-Jun;35(3):340-6. doi:
+10.1016/j.amjoto.2014.01.010.  Epub 2014 Feb 3.
+
+Emerging ciliopathies: are respiratory cilia compromised in Usher syndrome?
+
+Piatti G(1), De Santi MM(2), Brogi M(2), Castorina P(3), Ambrosetti U(3).
+
+Author information:
+(1)Department of Pathophysiology and Transplantation, University of Milan, 
+Fondazione IRCCS Ca' Granda, Ospedale Maggiore Policlinico, Italy. Electronic 
+address: gioia.piatti@unimi.it.
+(2)Department of Human Pathology and Oncology, University of Siena, Italy.
+(3)Department of Clinical Sciences and Community, University of Milan, 
+Fondazione IRCCS Ca' Granda, Ospedale Maggiore Policlinico, Italy.
+
+PURPOSE: Usher syndrome is a ciliopathy involving photoreceptors and cochlear 
+hair cells (sensory cilia): since sensory and motor ciliopathies can overlap, we 
+analysed the respiratory cilia (motile) in 17 patients affected by Usher 
+syndrome and 18 healthy control subject.
+PATIENTS AND METHODS: We studied the mucociliary transport time with the 
+saccharine test, ciliary motility and ultrastructure of respiratory cilia 
+obtained by nasal brushing; we also recorded the classical respiratory function 
+values by spirometry.
+RESULTS: All enrolled subjects showed normal respiratory function values. The 
+mean mucociliary transport time with saccharine was 22.33 ± 17.96 min, which is 
+in the range of normal values. The mean ciliary beat frequency of all subjects 
+was 8.81 ± 2.18 Hz, which is a value approaching the lower physiological limit. 
+None of the classical ciliary alterations characterizing the "ciliary primary 
+dyskinesia" was detected, although two patients showed alterations in number and 
+arrangement of peripheral microtubules and one patient had abnormal ciliary 
+roots.
+CONCLUSIONS: Respiratory cilia in Usher patients don't seem to have evident 
+ultrastructural alterations, as expected, but the fact that the ciliary motility 
+appeared slightly reduced could emphasize that a rigid distinction between 
+sensory and motor ciliopathies may not reflect what really occurs.
+
+Copyright © 2014 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.amjoto.2014.01.010
+PMID: 24602455 [Indexed for MEDLINE]
+
+
+30. Clin Anat. 2019 May;32(4):476-479. doi: 10.1002/ca.23367. Epub 2019 Mar 22.
+
+Jaw pain and myocardial ischemia: A review of potential neuroanatomical 
+pathways.
+
+Kikuta S(1)(2), Dalip D(3), Loukas M(3), Iwanaga J(1)(2)(4), Tubbs RS(1)(3).
+
+Author information:
+(1)Seattle Science Foundation, Seattle, Washington.
+(2)Dental and Oral Medical Center, Kurume University School of Medicine, Kurume, 
+Fukuoka, Japan.
+(3)Department of Anatomical Sciences, St. George's University, St. George's, 
+Grenada.
+(4)Division of Gross and Clinical Anatomy, Department of Anatomy, Kurume 
+University School of Medicine, Kurume, Fukuoka, Japan.
+
+Cardiac pain is usually manifested as a crushing, squeezing, or sensation of 
+pressure in the center of the chest. The pain can be referred to the left 
+shoulder, neck, jaw, and epigastric region as well as the temporomandibular 
+region, paranasal sinuses, and head in general. Although not well understood, 
+during myocardial ischemia, the process of cardiac referred pain to craniofacial 
+structures can be explained by the convergence of visceral and somatic relays at 
+the trigeminal nucleus in the brain stem. The goal of this article is to review 
+the possible pathways for referred jaw pain due to myocardial ischemia. Clin. 
+Anat. 32:476-479, 2019. © 2019 Wiley Periodicals, Inc.
+
+© 2019 Wiley Periodicals, Inc.
+
+DOI: 10.1002/ca.23367
+PMID: 30847968 [Indexed for MEDLINE]
+
+
+31. Rev Electroencephalogr Neurophysiol Clin. 1984 Dec;14(3):227-34. doi: 
+10.1016/s0370-4475(84)80009-x.
+
+Polygraphic study of vestibular stimulation in epileptic patients.
+
+Tartara A, Manni R, Mira E, Mevio E.
+
+Vertigo, vestibular function and the effect of labyrinthine stimulation on the 
+EEG were studied in 29 epileptic patients. Vertigo has no distinguishing 
+characteristics and the epileptic nature of this symptom can be only tentatively 
+inferred from its chronological relationship with the other epileptic features. 
+In a high percentage of epileptic subjects, especially those with focal 
+seizures, abnormal vestibular responses can be observed. This finding may be 
+ascribed to the existence of a common cerebral lesion responsible for both focal 
+seizures and vestibular abnormalities, even though the data do not allow us to 
+exclude the role played by antiepileptic treatment in modifying the vestibular 
+response. Caloric labyrinthine stimulation in the method employed by us shows a 
+limited activating effect on the EEG and clinical epileptic pattern. Even in the 
+positive cases this method does not allow us to reach any precise 
+anatomo-physiological conclusions.
+
+DOI: 10.1016/s0370-4475(84)80009-x
+PMID: 6441982 [Indexed for MEDLINE]
+
+
+32. Exp Brain Res. 2001 Dec;141(4):541-51. doi: 10.1007/s00221-001-0894-7. Epub
+2001  Oct 31.
+
+Vestibular projections in the human cortex.
+
+de Waele C(1), Baudonnière PM, Lepecq JC, Tran Ba Huy P, Vidal PP.
+
+Author information:
+(1)Laboratoire de Neurobiologie des Réseaux Sensorimoteurs, ESA 7060, CNRS-Paris 
+6-Paris 7, 45 rue des Saints Pères, 75270 Paris Cedex 06, France.
+
+There is considerable evidence from studies on cats and monkeys that several 
+cortical areas such as area 2v at the tip of the intraparietal sulcus, area 3av 
+in the sulcus centralis, the parietoinsular vestibular cortex adjacent to the 
+posterior insula (PIVC) and area 7 in the inferior parietal lobule are involved 
+in the processing of vestibular information. Microelectrode recordings from 
+these areas have shown that: (1) most of these cortical neurons are connected 
+trisynaptically to the labyrinthine endorgans and (2) they receive converging 
+vestibular, visual and somatosensory inputs. These data suggest that a 
+multimodal cortical system is involved in postural and gaze control. In humans, 
+recent positron emission tomography (PET) scans and functional magnetic 
+resonance imaging (fMRI) studies have largely confirmed these data. However, 
+because of the limited temporal resolution of these two methods, the minimum 
+time of arrival of labyrinthine inputs from the vestibular hair cells to these 
+cortical areas has not yet been determined. In this study, we used the evoked 
+potential method to attempt to answer this question. Due to its excellent 
+temporal resolution, this method is ideal for the investigation of the tri- or 
+polysynaptic nature of the vestibulocortical pathways. Eleven volunteer 
+patients, who underwent a vestibular neurectomy due to intractable Meniere's 
+disease (MD) or acoustic neurinoma resection, were included in this experiment. 
+Patients were anesthetized and the vestibular nerve was electrically stimulated. 
+The evoked potentials were recorded by 30 subcutaneous active electrodes located 
+on the scalp. The brain electrical source imaging (BESA) program (version 2.0, 
+1995) was used to calculate dipole sources. The latency period for the 
+activation of five distinct cortical zones, including the prefrontal and/or the 
+frontal lobe, the ipsilateral temporoparietal cortex, the anterior portion of 
+the supplementary motor area (SMA) and the contralateral parietal cortex, was 6 
+ms. The short latency period recorded for each of these areas indicates that 
+several trisynaptic pathways, passing through the vestibular nuclei and the 
+thalamic neurons, link the primary vestibular afferents to the cortex. We 
+suggest that all these areas, including the prefrontal area, process egomotion 
+information and may be involved in planning motor synergies to counteract loss 
+of equilibrium.
+
+DOI: 10.1007/s00221-001-0894-7
+PMID: 11810147 [Indexed for MEDLINE]

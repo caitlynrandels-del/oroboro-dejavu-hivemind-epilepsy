@@ -1,0 +1,301 @@
+1. N Engl J Med. 2017 May 25;376(21):2011-2020. doi: 10.1056/NEJMoa1611618.
+
+Trial of Cannabidiol for Drug-Resistant Seizures in the Dravet Syndrome.
+
+Devinsky O(1), Cross JH(1), Laux L(1), Marsh E(1), Miller I(1), Nabbout R(1), 
+Scheffer IE(1), Thiele EA(1), Wright S(1); Cannabidiol in Dravet Syndrome Study 
+Group.
+
+Collaborators: Cances C, DeSaint Martin A, Villeneuve N, Mazurkiewicz-Beldzinska 
+M, Zolnowska M, Appleton R, Chin R, Eltze C, Zuberi S, Barron T, Bluvstein J, 
+Clark GD, Davis RG, Filloux FM, Flamini R, Friedman D, Joshi C, Patel A, Wilfong 
+A, Wirrell EC, Wong M, French J, Dlugos D, Kessler S, Sadleir L, Sullivan J, 
+Checketts D, Guy G, Roberts C, Osborn K, Lauder H.
+
+Author information:
+(1)From the New York University Langone Comprehensive Epilepsy Center, New York 
+(O.D.); the University College London Great Ormond Street Institute of Child 
+Health (J.H.C.) and GW Pharmaceuticals (S.W.) - both in London; Lurie Children's 
+Epilepsy Center, Ann and Robert H. Lurie Children's Hospital of Chicago, Chicago 
+(L.L.); the Children's Hospital of Philadelphia, Philadelphia (E.M.); Miami 
+Children's Hospital, Miami (I.M.); Hôpital Necker-Enfants Malades, Paris (R.N.); 
+Florey Institute, Austin Health and Royal Children's Hospital, University of 
+Melbourne, Melbourne, VIC, Australia (I.E.S.); and Massachusetts General 
+Hospital, Boston (E.A.T.).
+
+Comment in
+    N Engl J Med. 2017 May 25;376(21):2075-2076. doi: 10.1056/NEJMe1702205.
+    Nat Rev Neurol. 2017 Jul;13(7):383. doi: 10.1038/nrneurol.2017.86.
+    N Engl J Med. ;377(7):699. doi: 10.1056/NEJMc1708349.
+    Arch Dis Child Educ Pract Ed. 2018 Oct;103(5):278-279. doi: 
+10.1136/archdischild-2017-313700.
+    Epilepsy Curr. 2017 Sep-Oct;17(5):281-282. doi: 10.5698/1535-7597.17.5.281.
+
+BACKGROUND: The Dravet syndrome is a complex childhood epilepsy disorder that is 
+associated with drug-resistant seizures and a high mortality rate. We studied 
+cannabidiol for the treatment of drug-resistant seizures in the Dravet syndrome.
+METHODS: In this double-blind, placebo-controlled trial, we randomly assigned 
+120 children and young adults with the Dravet syndrome and drug-resistant 
+seizures to receive either cannabidiol oral solution at a dose of 20 mg per 
+kilogram of body weight per day or placebo, in addition to standard 
+antiepileptic treatment. The primary end point was the change in 
+convulsive-seizure frequency over a 14-week treatment period, as compared with a 
+4-week baseline period.
+RESULTS: The median frequency of convulsive seizures per month decreased from 
+12.4 to 5.9 with cannabidiol, as compared with a decrease from 14.9 to 14.1 with 
+placebo (adjusted median difference between the cannabidiol group and the 
+placebo group in change in seizure frequency, -22.8 percentage points; 95% 
+confidence interval [CI], -41.1 to -5.4; P=0.01). The percentage of patients who 
+had at least a 50% reduction in convulsive-seizure frequency was 43% with 
+cannabidiol and 27% with placebo (odds ratio, 2.00; 95% CI, 0.93 to 4.30; 
+P=0.08). The patient's overall condition improved by at least one category on 
+the seven-category Caregiver Global Impression of Change scale in 62% of the 
+cannabidiol group as compared with 34% of the placebo group (P=0.02). The 
+frequency of total seizures of all types was significantly reduced with 
+cannabidiol (P=0.03), but there was no significant reduction in nonconvulsive 
+seizures. The percentage of patients who became seizure-free was 5% with 
+cannabidiol and 0% with placebo (P=0.08). Adverse events that occurred more 
+frequently in the cannabidiol group than in the placebo group included diarrhea, 
+vomiting, fatigue, pyrexia, somnolence, and abnormal results on liver-function 
+tests. There were more withdrawals from the trial in the cannabidiol group.
+CONCLUSIONS: Among patients with the Dravet syndrome, cannabidiol resulted in a 
+greater reduction in convulsive-seizure frequency than placebo and was 
+associated with higher rates of adverse events. (Funded by GW Pharmaceuticals; 
+ClinicalTrials.gov number, NCT02091375 .).
+
+DOI: 10.1056/NEJMoa1611618
+PMID: 28538134 [Indexed for MEDLINE]
+
+
+2. N Engl J Med. 2018 May 17;378(20):1888-1897. doi: 10.1056/NEJMoa1714631.
+
+Effect of Cannabidiol on Drop Seizures in the Lennox-Gastaut Syndrome.
+
+Devinsky O(1), Patel AD(1), Cross JH(1), Villanueva V(1), Wirrell EC(1), 
+Privitera M(1), Greenwood SM(1), Roberts C(1), Checketts D(1), VanLandingham 
+KE(1), Zuberi SM(1); GWPCARE3 Study Group.
+
+Collaborators: Nabbout R, Bhathal H, Gil-Nagel A, Rodruguez-Uranga J, 
+Sanchez-Carpintero R, Chin R, Bailey R, Barron T, Clarke D, Crepeau A, Davis R, 
+Goyal M, Halford J, Kang H, Madan-Cohen J, Mitchell W, Nahouraii R, Park Y, 
+Perry S, Wechsler R, Weinstock A, Wong M, Dlugos D, French J, Kessler S, 
+Shellhaas R, Sullivan J, Thio LL.
+
+Author information:
+(1)From New York University Langone Comprehensive Epilepsy Center, New York 
+(O.D.); Nationwide Children's Hospital and the Ohio State University College of 
+Medicine, Columbus (A.D.P.), and the University of Cincinnati Medical Center, 
+Department of Neurology, Cincinnati (M.P.) - all in Ohio; UCL Great Ormond 
+Street Institute of Child Health, London (J.H.C.), GW Research Ltd., Cambridge 
+(S.M.G., C.R., D.C.), and the Royal Hospital for Children and School of 
+Medicine, University of Glasgow, Glasgow (S.M.Z.) - all in the United Kingdom; 
+Refractory Epilepsy Unit, Neurology Service, Hospital Universitario y 
+Politécnico La Fe, Valencia, Spain (V.V.); the Divisions of Child and Adolescent 
+Neurology and Epilepsy, Department of Neurology, Mayo Clinic, Rochester, MN 
+(E.C.W.); and Greenwich Biosciences, Carlsbad, CA (K.E.V.).
+
+Comment in
+    Nat Rev Neurol. 2018 Jul;14(7):380-381. doi: 10.1038/s41582-018-0022-y.
+    N Engl J Med. 2018 Aug 23;379(8):794. doi: 10.1056/NEJMc1807878.
+    N Engl J Med. 2018 Aug 23;379(8):794. doi: 10.1056/NEJMc1807878.
+    Epilepsy Curr. 2019 Mar-Apr;19(2):93-95. doi: 10.1177/1535759719835671.
+
+BACKGROUND: Cannabidiol has been used for treatment-resistant seizures in 
+patients with severe early-onset epilepsy. We investigated the efficacy and 
+safety of cannabidiol added to a regimen of conventional antiepileptic 
+medication to treat drop seizures in patients with the Lennox-Gastaut syndrome, 
+a severe developmental epileptic encephalopathy.
+METHODS: In this double-blind, placebo-controlled trial conducted at 30 clinical 
+centers, we randomly assigned patients with the Lennox-Gastaut syndrome (age 
+range, 2 to 55 years) who had had two or more drop seizures per week during a 
+28-day baseline period to receive cannabidiol oral solution at a dose of either 
+20 mg per kilogram of body weight (20-mg cannabidiol group) or 10 mg per 
+kilogram (10-mg cannabidiol group) or matching placebo, administered in two 
+equally divided doses daily for 14 weeks. The primary outcome was the percentage 
+change from baseline in the frequency of drop seizures (average per 28 days) 
+during the treatment period.
+RESULTS: A total of 225 patients were enrolled; 76 patients were assigned to the 
+20-mg cannabidiol group, 73 to the 10-mg cannabidiol group, and 76 to the 
+placebo group. During the 28-day baseline period, the median number of drop 
+seizures was 85 in all trial groups combined. The median percent reduction from 
+baseline in drop-seizure frequency during the treatment period was 41.9% in the 
+20-mg cannabidiol group, 37.2% in the 10-mg cannabidiol group, and 17.2% in the 
+placebo group (P=0.005 for the 20-mg cannabidiol group vs. placebo group, and 
+P=0.002 for the 10-mg cannabidiol group vs. placebo group). The most common 
+adverse events among the patients in the cannabidiol groups were somnolence, 
+decreased appetite, and diarrhea; these events occurred more frequently in the 
+higher-dose group. Six patients in the 20-mg cannabidiol group and 1 patient in 
+the 10-mg cannabidiol group discontinued the trial medication because of adverse 
+events and were withdrawn from the trial. Fourteen patients who received 
+cannabidiol (9%) had elevated liver aminotransferase concentrations.
+CONCLUSIONS: Among children and adults with the Lennox-Gastaut syndrome, the 
+addition of cannabidiol at a dose of 10 mg or 20 mg per kilogram per day to a 
+conventional antiepileptic regimen resulted in greater reductions in the 
+frequency of drop seizures than placebo. Adverse events with cannabidiol 
+included elevated liver aminotransferase concentrations. (Funded by GW 
+Pharmaceuticals; GWPCARE3 ClinicalTrials.gov number, NCT02224560 .).
+
+DOI: 10.1056/NEJMoa1714631
+PMID: 29768152 [Indexed for MEDLINE]
+
+
+3. Lancet. 2018 Mar 17;391(10125):1085-1096. doi: 10.1016/S0140-6736(18)30136-3. 
+Epub 2018 Jan 26.
+
+Cannabidiol in patients with seizures associated with Lennox-Gastaut syndrome 
+(GWPCARE4): a randomised, double-blind, placebo-controlled phase 3 trial.
+
+Thiele EA(1), Marsh ED(2), French JA(3), Mazurkiewicz-Beldzinska M(4), Benbadis 
+SR(5), Joshi C(6), Lyons PD(7), Taylor A(8), Roberts C(8), Sommerville K(9); 
+GWPCARE4 Study Group.
+
+Collaborators: Gunning B, Gawlowicz J, Lisewski P, Mazurkiewicz Beldzinska M, 
+Mitosek Szewczyk K, Steinborn B, Zolnowska M, Hughes E, McLellan A, Benbadis S, 
+Ciliberto M, Clark G, Dlugos D, Filloux F, Flamini R, French J, Frost M, Haut S, 
+Joshi C, Kapoor S, Kessler S, Laux L, Lyons P, Marsh E, Moore D, Morse R, 
+Nagaraddi V, Rosenfeld W, Seltzer L, Shellhaas R, Sullivan J, Thiele E, Thio LL, 
+Wang D, Wilfong A.
+
+Author information:
+(1)Pediatric Epilepsy Program, Massachusetts General Hospital, Boston, MA, USA. 
+Electronic address: ethiele@mgh.harvard.edu.
+(2)Division of Child Neurology, Children's Hospital of Philadelphia, 
+Philadelphia, PA, USA.
+(3)Department of Neurology, New York University School of Medicine, New York, 
+NY, USA.
+(4)Department of Developmental Neurology, Medical University of Gdansk, Gdansk, 
+Poland.
+(5)University of South Florida, Tampa, FL, USA.
+(6)Children's Hospital Colorado, Aurora, CO, USA.
+(7)Winchester Neurological Consultants, Winchester, VA, USA.
+(8)GW Research, Cambridge, UK.
+(9)Greenwich Biosciences, Research Triangle Park, NC, USA; Duke University, 
+Durham, NC, USA.
+
+Comment in
+    Lancet. 2018 Mar 17;391(10125):1006-1007. doi: 
+10.1016/S0140-6736(18)30135-1.
+    Explore (NY). 2018 Jul - Aug;14(4):311-313. doi: 
+10.1016/j.explore.2018.04.005.
+
+BACKGROUND: Patients with Lennox-Gastaut syndrome, a rare, severe form of 
+epileptic encephalopathy, are frequently treatment resistant to available 
+medications. No controlled studies have investigated the use of cannabidiol for 
+patients with seizures associated with Lennox-Gastaut syndrome. We therefore 
+assessed the efficacy and safety of cannabidiol as an add-on anticonvulsant 
+therapy in this population of patients.
+METHODS: In this randomised, double-blind, placebo-controlled trial done at 24 
+clinical sites in the USA, the Netherlands, and Poland, we investigated the 
+efficacy of cannabidiol as add-on therapy for drop seizures in patients with 
+treatment-resistant Lennox-Gastaut syndrome. Eligible patients (aged 2-55 years) 
+had Lennox-Gastaut syndrome, including a history of slow (<3 Hz) spike-and-wave 
+patterns on electroencephalogram, evidence of more than one type of generalised 
+seizure for at least 6 months, at least two drop seizures per week during the 
+4-week baseline period, and had not responded to treatment with at least two 
+antiepileptic drugs. Patients were randomly assigned (1:1) using an interactive 
+voice response system, stratified by age group, to receive 20 mg/kg oral 
+cannabidiol daily or matched placebo for 14 weeks. All patients, caregivers, 
+investigators, and individuals assessing data were masked to group assignment. 
+The primary endpoint was percentage change from baseline in monthly frequency of 
+drop seizures during the treatment period, analysed in all patients who received 
+at least one dose of study drug and had post-baseline efficacy data. All 
+randomly assigned patients were included in the safety analyses. This study is 
+registered with ClinicalTrials.gov, number NCT02224690.
+FINDINGS: Between April 28, 2015, and Oct 15, 2015, we randomly assigned 171 
+patients to receive cannabidiol (n=86) or placebo (n=85). 14 patients in the 
+cannabidiol group and one in the placebo group discontinued study treatment; all 
+randomly assigned patients received at least one dose of study treatment and had 
+post-baseline efficacy data. The median percentage reduction in monthly drop 
+seizure frequency from baseline was 43·9% (IQR -69·6 to -1·9) in the cannibidiol 
+group and 21·8% (IQR -45·7 to 1·7) in the placebo group. The estimated median 
+difference between the treatment groups was -17·21 (95% CI -30·32 to -4·09; 
+p=0·0135) during the 14-week treatment period. Adverse events occurred in 74 
+(86%) of 86 patients in the cannabidiol group and 59 (69%) of 85 patients in the 
+placebo group; most were mild or moderate. The most common adverse events were 
+diarrhoea, somnolence, pyrexia, decreased appetite, and vomiting. 12 (14%) 
+patients in the cannabidiol group and one (1%) patient in the placebo group 
+withdrew from the study because of adverse events. One patient (1%) died in the 
+cannabidiol group, but this was considered unrelated to treatment.
+INTERPRETATION: Add-on cannabidiol is efficacious for the treatment of patients 
+with drop seizures associated with Lennox-Gastaut syndrome and is generally well 
+tolerated. The long-term efficacy and safety of cannabidiol is currently being 
+assessed in the open-label extension of this trial.
+FUNDING: GW Pharmaceuticals.
+
+Copyright © 2018 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S0140-6736(18)30136-3
+PMID: 29395273 [Indexed for MEDLINE]
+
+
+4. Eur J Clin Pharmacol. 2024 Feb;80(2):175-183. doi: 10.1007/s00228-023-03597-y.
+ Epub 2023 Nov 24.
+
+Antidepressant use and the risk of seizure: a meta-analysis of observational 
+studies.
+
+Yang W(1), Jia YH(2), Jiang HY(3), Li AJ(4).
+
+Author information:
+(1)Department of Oncology, Hangzhou Red Cross Hospital, Hangzhou, Zhejiang, 
+China.
+(2)Pharmacy Department, The 960th Hospital of PLA, Jinan, China.
+(3)State Key Laboratory for Diagnosis and Treatment of Infectious Diseases, 
+Collaborative Innovation Center for Diagnosis and Treatment of Infectious 
+Diseases, The First Affiliated Hospital, College of Medicine, Zhejiang 
+University, Hangzhou, China.
+(4)Pharmacy Department, The 960th Hospital of PLA, Jinan, China. 
+liaijuan2023@163.com.
+
+PURPOSE: The association between antidepressant use and the risk of seizures 
+remains controversial. Therefore, this meta-analysis examined whether 
+antidepressant use affects the risk of seizures.
+METHODS: To identify relevant observational studies, we conducted systematic 
+searches in PubMed and Embase of studies published through May 2023. 
+Random-effects models were used to estimate overall relative risk.
+RESULTS: Our meta-analysis included eight studies involving 1,709,878 
+individuals. Our results showed that selective serotonin reuptake inhibitors 
+(SSRI) (odds ratio [OR] 1.48, 95% confidence interval [CI] 1.32-1.66; P < 0.001) 
+and selective noradrenalin reuptake inhibitors (SNRI) (OR 1.65, 95% CI 
+1.24-2.19; P = 0.001), but not tricyclic antidepressants (TCA) (OR 1.27, 95% CI 
+0.84-1.92; P = 0.249), were associated with an increased risk of seizures. 
+Subgroup analyses revealed an OR of 2.35 (95% CI 1.7, 3.24; P < 0.001) among 
+short-term (< 30 days) antidepressant users.
+CONCLUSIONS: The findings of this meta-analysis support an increased risk of 
+seizures in new-generation antidepressant users, expanding previous knowledge by 
+demonstrating a more pronounced risk in short-term users.
+
+© 2023. The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, 
+part of Springer Nature.
+
+DOI: 10.1007/s00228-023-03597-y
+PMID: 37996536 [Indexed for MEDLINE]
+
+
+5. J Am Geriatr Soc. 2000 May;48(5):560-6. doi:
+10.1111/j.1532-5415.2000.tb05005.x.
+
+Update on electroconvulsive therapy (ECT) in older adults.
+
+Kelly KG(1), Zisselman M.
+
+Author information:
+(1)Temple University School of Medicine, Philadelphia, Pennsylvania, USA.
+
+Electroconvulsive therapy (ECT) is used increasingly in the older adult 
+population for major depression, particularly when depression is not responsive 
+to medications, when antidepressants are not tolerated due to side effects, or 
+when depression is accompanied by life-threatening complications such as severe 
+weight loss or catatonia where a rapid definitive response is required. ECT is 
+considered a low-risk procedure that can be successfully done in medically ill 
+older adults, but it is associated with a brief period of increased blood 
+pressure and pulse leading to increased myocardial oxygen demand. ECT may cause 
+delirium, particularly in the cognitively impaired older. As successful 
+management of older patients undergoing a course of ECT often involves 
+geriatricians and other medical practitioners, this review provides an update on 
+the indications for ECT, how it is done, the common complications seen after the 
+procedure, and its efficacy. Finally, specific recommendations for management 
+are made.
+
+DOI: 10.1111/j.1532-5415.2000.tb05005.x
+PMID: 10811552 [Indexed for MEDLINE]

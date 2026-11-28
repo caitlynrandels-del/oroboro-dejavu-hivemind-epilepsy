@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+
+<!----------------------------------------------------------------------------
+ file: $ISIP_WEB/projects/nedc/html/tuh_eeg/index.shtml
+
+ revision history:
+  20251228 (JP): switch to ssh keys for distribution
+  20220224 (JP): maintenance
+  20180525 (LJ): initial version
+
+ This file is the  html code for the downloads page on the TUH EEG 
+ web site.
+
+ The page is laid out in this way:
+
+   --- header --
+   -----q11-----
+   -----q21-----
+   -----q31-----
+   -----q41-----
+   ---footer----
+
+ where:
+
+   header: the ISIP logo and links to subpages
+   q11: overview
+
+   q11: downloads
+   q21: data resources
+   q31: supporting software
+   q31: documentation
+   q41: user instructions
+   footer: our standard footer containing contact information
+
+ This page was designed using bootstrap and uses a css file to define 
+ all of the styles.
+----------------------------------------------------------------------------->
+
+<html lang="en">
+
+ <!--------------- define the contents of the html head tag ----------------->
+ <!--                                                                      -->
+ <head>
+
+  <!-- display the page title -->
+  <!--                        -->
+  <title>Temple University EEG Corpus - Downloads</title>
+
+  <!-- define site information for search engines -->
+  <!--                                            -->     
+  <meta name="description"
+   content="Temple University EEG Corpus - Downloads">
+  <meta name="author" content="Joseph Picone">
+
+  <!-- load three things to properly set up a page:                  -->
+  <!--  (1) the general html imports bootstrap/metadata/scaling css  -->
+  <!--  (2) the general tuh_eeg web site css                         -->
+  <!--  (3) the specific css for this page                           -->
+
+  <!-----------------------------------------------------------------------------
+ file: $ISIP_WEB/templates/bootstrap/general/general.shtml
+
+ revision history:
+  20171228 (TE): initial version
+
+ This is a general file that will be used on all isip pages. It contains meta-
+ data that apply to all pages, and it imports bootstrap's files
+
+   1. general metadata information
+   2. bootstrap files
+------------------------------------------------------------------------------>
+
+<!----------------------------------metadata---------------------------------->
+<!---------------------------------------------------------------------------->
+
+  <!-- define the default character set as utf-8 -->
+  <!--                                           -->
+  <meta charset="utf-8">
+  
+  <!-- allow support for IE 8 and 9 -->
+  <!--                              -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- make the browser load the page at device's resolution -->
+  <!--                                                       -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+
+<!----------------------------import bootstrap files-------------------------->
+<!---------------------------------------------------------------------------->
+
+  <!-- load bootstrap's jQuery -->
+  <!--                         -->
+  <script
+   src="/bootstrap/v3.3.7/jquery/jquery.min.js">
+  </script>
+
+  <!-- load bootstrap's Javascript -->
+  <!--                             -->
+  <script
+   src="/bootstrap/v3.3.7/js/bootstrap.min.js">
+  </script>
+
+  <!-- load boostrap's core css link -->
+  <!--                    -->
+  <link
+   rel="stylesheet"
+   type="text/css"
+   href="/bootstrap/v3.3.7/css/bootstrap.min.css">
+
+  <!-- load the general.css scaling file -->
+  <!--                                   -->
+  <link rel="stylesheet" type="text/css" 
+   href="/templates/bootstrap/general/general.css">
+
+<!-- end of file -->
+<!--             -->
+
+  <link rel="stylesheet" type="text/css"
+   href="/templates/bootstrap/tuh_eeg/tuh_eeg.css">
+  
+  <link rel="stylesheet" type="text/css"
+   href="./index.css">
+ </head>
+
+ <!---------------------- define the html page body ------------------------>
+ <!--                                                                     --> 
+ <body>
+  <!--------------------- define the html page header ----------------------->
+  <!--                                                                     -->
+  <header>
+  
+   <!-- display the navigation bar -->
+   <!--                            -->
+   <!----------------------------------------------------------------------------
+ file: $ISIP_WEB/templates/bootstrap/tuh_eeg/header.shtml
+
+ revision history:
+  20180405 (LJ): restructured for bootstrap
+  20180223 (LJ): initial version
+
+ This file is the html code for the header on each page. It creates a static
+ navbar at the top of the page.
+
+   |      q20      |q21|q22|q23|q24|
+
+ where:
+
+   q20: navbar logo
+   q21: overview link
+   q22: data link
+   q23: software link
+   q24: faq link
+
+ The navbar will remain at 32px when screen > 992px. Any lower resolution will
+ collapse the navbar and create a button for the links.
+----------------------------------------------------------------------------->
+
+<!--------------------------------Header------------------------------------->
+<!--                                                                       -->
+
+<nav class="navbar-custom navbar-default navbar-static-top"
+ role="navigation">
+
+ <!-- applies bootstrap's css styles -->
+ <!--                                -->
+ <div class="container-fluid">
+  <div class="navbar-header">
+
+   <!-- Mobile button (Top right of menubar -->
+   <!-- when width of page is XS)           -->
+   <!--                                     -->
+   <button type="button" class="navbar-toggle" data-toggle="collapse"
+    data-target="#myNavbar">
+    <span class="icon-bar"></span>
+    <span class="icon-bar"></span>
+    <span class="icon-bar"></span>
+   </button>
+
+   <!-- navbar text placed on the left -->
+   <!--                                -->
+   <a class="navbar-brand" href="/projects/nedc/html/resources.shtml"
+    style="padding-left: 0px;">
+    Open Source EEG Resources
+   </a>
+  </div>
+
+  <!--                 Menu tabs                   -->
+  <!--                                             -->
+  <div class="collapse navbar-collapse" id="myNavbar">
+   <ul class="nav navbar-nav pull-right p">
+    <li id="home_id">
+     <a href="/projects/tuh_eeg/index.shtml">Home</a></li>
+    <li id="overview_id">
+      <a href="/projects/tuh_eeg/html/overview.shtml">Overview</a>
+    </li>
+    <li id="downloads_id">
+     <a href="/projects/nedc/html/tuh_eeg/index.shtml">Downloads</a>
+    </li>
+    <li id="faq_id">
+     <a href="/projects/tuh_eeg/html/faq.shtml">FAQ</a>
+    </li>
+   </ul>
+  </div>
+ </div>
+</nav>
+
+<!-- display seizure banner -->
+<div class="banner_seiz">
+ <img src="/images/bootstrap/tuh_eeg/prod/tuh_eeg_signal_long.jpg">
+</div>
+
+<!-- display page title -->
+<div id="page_title">
+  <h1>Electroencephalography (EEG) Resources</h1>
+</div>
+
+<!-- end of file -->
+<!--             -->
+
+   
+   <!-- changes the style of the tab of the navbar -->
+   <!-- depending on which page you're on          -->
+   <!--                                            -->
+   <script>
+    $("#downloads_id").addClass('item active');
+   </script>
+  </header>
+   
+  <!-- display the main page content -->
+  <!--                               -->
+  <main class="container-fluid">
+   <div class="row">
+
+    <!-- buffer -->
+    <!--        -->
+    <div class="col-sm-2"></div>
+    
+    <!-- center panel -->
+    <!--              -->
+    <div class="col-sm-8">
+    
+     <!-- horizontal line -->
+     <!--                 -->
+     &nbsp;
+     <hr>
+     <br>
+
+     <!-- table of contents -->
+     <!--                   -->
+     <p>
+      <a href="#corp" style="text-decoration: none;">Corpora:</a>
+      <a href="#c_tueg">TUEG</a> |
+      <a href="#c_tuab">TUAB</a> |
+      <a href="#c_tuar">TUAR</a> |
+      <a href="#c_tuep">TUEP</a> |
+      <a href="#c_tuev">TUEV</a> |
+      <a href="#c_tusz">TUSZ</a> |
+      <a href="#c_tusl">TUSL</a>
+
+      <br>
+
+      <a href="#soft" style="text-decoration: none;">Software:</a>
+      <a href="#s_egas">EGAS</a> |
+      <a href="#s_erdr">ERDR</a> |
+      <a href="#s_eegr">EEGR</a> |
+      <a href="#s_eval">EVAL</a> |
+      <a href="#s_pypr">PYPR</a> |
+      <a href="#s_medf">MEDF</a> |
+      <a href="#s_edfb">EDFB</a> |
+      <a href="#s_pyed">PYED</a>
+
+      <br>
+
+      <a href="#docu" style="text-decoration: none;">
+       Documentation:</a>
+      <a href="#d_elec">ELEC</a> |
+      <a href="#d_anno">ANNO</a> |
+      <a href="#d_rprt">RPRT</a>
+
+      <br>
+
+      <a href="#inst" style="text-decoration: none;">Instructions:</a>
+      <a href="#i_rsyn">RSYN</a> |
+      <a href="#i_disk">DISK</a>
+     </p>
+
+     <p>
+      <b>
+       To request access to the TUH EEG Corpus, please fill out
+     
+       <a href="/projects/nedc/forms/tuh_eeg.pdf" target="_top">this form</a>
+
+       and email a signed copy to
+
+       <a href="mailto:help@nedcdata.org?Subject=Download%20The%20TUH%20EEG%20Corpus">
+        help@nedcdata.org</a>.
+
+       Please include "Download The TUH EEG Corpus" in the subject line
+       or click on this
+
+       <a href="mailto:help@nedcdata.org?Subject=Download%20The%20TUH%20EEG%20Corpus">
+        link</a>.
+      </b>
+     </p>
+
+     <p>
+      Note this is an Adobe Acrobat form, and it is best filled out
+      using Adobe Acrobat or a similarly compatible tool. We suggest you
+      download a copy to your desktop and fill it out using a local app,
+      rather than attempt to complete the form from within a browser.
+     </p>
+
+     <p>
+      The form must be filled out correctly or it will be returned to you.
+      Please follow the instructions on the form very carefully, including
+      completing the address information accurately. This is very important
+      and we cannot accept forms with incorrect addresses.
+     </p>
+
+     <p>
+      Once your form is accepted, you will receive information about
+      the credentials used to access the data in a separate email, and
+      be added to our listserv. This usually takes about 24 to 48
+      hours. We need to track who downloads the data. We also want to
+      be able to inform you of any updates to the releases.
+     </p>
+
+     <!-- add a blank line -->
+     <!--                  -->
+     <p>&nbsp;</p>
+
+     <!-- section 1: corpora -->
+     <!--                    -->
+     <hr>
+     <h2>
+      <a name="corp" id="corp" style="text-decoration: none;">
+       <b>Corpora</b></a>
+     </h2>
+
+     <p>
+      Once you have successfully registered and transmitted your
+      ssh keys, you can download our corpora using rsync. The
+      path for the most current release is shown with each entry.
+     </p>
+
+     <ul>
+      <li>
+       <p>
+        <a name="c_tueg" id="c_tueg" style="text-decoration: none;">
+         The TUH EEG Corpus
+	 (<a href="../../data/tuh_eeg/tuh_eeg/">TUEG</a>)
+	 [rsync path: data/tuh_eeg/tuh_eeg/v2.0.2]:
+	</a>
+
+        A rich archive of 26,846 clinical EEG recordings collected 
+        at Temple University Hospital (TUH) from 2002 - 2017.
+        Read this 
+        <a href="/publications/journals_refereed/2016/frontiers_neuroscience/tuh_eeg/">
+         journal paper</a>
+        for a more complete description of the corpus.
+       </p>
+      </li>
+
+      <li>
+       <p>
+        <a name="c_tuab" id="c_tuab" style="text-decoration: none;">
+         The TUH Abnormal EEG Corpus
+	 (<a href="../../data/tuh_eeg/tuh_eeg_abnormal/">TUAB</a>)
+         [rsync path: data/tuh_eeg/tuh_eeg_abnormal/v3.0.1]:
+	</a>
+
+        A corpus of EEGs that have been annotated as normal or abnormal.
+        Read
+        <a href="/publications/ms_theses/2017/abnormal/thesis/">
+         Silvia Lopez's MS thesis</a>
+        for a description of the corpus.
+       </p>
+      </li>
+
+      <li>
+       <p>
+        <a name="c_tuar" id="c_tuar" style="text-decoration: none;">
+         The TUH EEG Artifact Corpus
+	 (<a href="../../data/tuh_eeg/tuh_eeg_artifact/">TUAR</a>)
+         [rsync path: data/tuh_eeg/tuh_eeg_artifact/v3.0.1]:
+	</a>	
+
+        This subset of TUEG that contains annotations of
+        5 different artifacts: (1) eye movement (EYEM), (2) chewing (CHEW), 
+        (3) shivering (SHIV), (4) electrode pop, electrode static, 
+        and lead artifacts (ELPP), and (5) muscle artifacts (MUSC).
+       </p>
+       </li>
+
+       <li>
+        <p>
+	 <a name="c_tuep" id="c_tuep" style="text-decoration: none;">
+	  The TUH EEG Epilepsy Corpus
+	  (<a href="../../data/tuh_eeg/tuh_eeg_epilepsy/">TUEP</a>)
+	  [rsync path: data/tuh_eeg/tuh_eeg_epilepsy/v3.1.0]:
+	 </a>
+
+	 This is a subset of TUEG that contains 100 subjects 
+	 epilepsy and 100 subjects without epilepsy, as determined
+	 by a certified neurologist. The data was developed in collaboration
+	 with a number of partners including NIH. This new version of
+	 the corpus has seizure annotations and includes metadata on
+	 diseases, medications and other relevant information.
+	</p>
+       </li>
+
+       <li>
+        <p>
+	 <a name="c_tuev" id="c_tuev" style="text-decoration: none;">
+	  The TUH EEG Events Corpus
+	 (<a href="../../data/tuh_eeg/tuh_eeg_events/">TUEV</a>)
+	  [rsync path: data/tuh_eeg/tuh_eeg_events/v2.0.1]:
+	 </a>
+
+	 This corpus is a subset of TUEG that contains annotations
+	 of EEG segments as one of six classes:
+	 (1) spike and sharp wave (SPSW),
+	 (2) generalized periodic epileptiform discharges (GPED),
+	 (3) periodic lateralized epileptiform discharges (PLED),
+	 (4) eye movement (EYEM), (5) artifact (ARTF) and
+	 (6) background (BCKG).
+	</p>
+       </li>
+
+      <li>
+       <p>
+	<a name="c_tusz" id="c_tusz" style="text-decoration: none;">
+	 The TUH EEG Seizure Corpus (TUSZ)
+	 [rsync path: data/tuh_eeg/tuh_eeg_seizure/v2.0.6]:
+	</a>
+
+	This corpus has EEG signals that have been manually
+	annotated data for seizure events (start time, stop, channel and
+	seizure type). For more information about this
+	corpus, please refer to our
+	<a href="/publications/book_sections/2020/springer/eeg/">book section</a>.
+	The annotation guidelines are described
+	<a href="/publications/reports/2026/eeg/">here</a>.
+	The electrode configurations and channel labels are described
+	<a href="/publications/reports/2020/tuh_eeg/electrodes/">here</a>.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="c_tusl" id="c_tusl" style="text-decoration: none;">
+	 The TUH EEG Slowing Corpus
+	 (<a href="../../data/tuh_eeg/tuh_eeg_slowing/">TUSL</a>)
+	 [rsync path: data/tuh_eeg/tuh_eeg_slowing/v2.0.1]:
+	</a>
+
+	This is another subset of TUEG that contains annotations
+	of slowing events. This corpus has been used to study common 
+	error modalities in automated seizure detection.
+       </p>
+      </li>
+     </ul>
+
+     <!-- section 2: software -->
+     <!--                     -->
+     <br>
+     <hr>
+     <h2>
+      <a name="soft" id="soft" style="text-decoration: none;">
+       <b>Software</b></a>
+     </h2>
+
+     <p>
+      This section of our web site contains a rich collection of machine
+      learning systems and supporting software, including our best
+      EEG seizure detection system.
+     </p>
+
+     <ul>
+      <li>
+       <p>
+	<a name="s_egas" id="s_egas" style="text-decoration: none;">
+	 NEDC EEG Annotation System</a>
+	(<a href="../../data/tuh_eeg_software/nedc_eas_v6.0.2.tar.gz">EAS: v6.0.2</a>):
+	A tool that allows rapid annotation of EEG signals.
+	The tool includes spectrogram and energy plots, and is capable
+	of transcribing data in real time. Learn more about this
+	tool from our
+	<a href="/publications/conference_presentations/2018/ieee_spmb/demo/">
+	 IEEE SPMB 2018 paper</a>.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="s_erdr" id="s_erdr" style="text-decoration: none;">
+	 NEDC ResNet Decoder Real-Time</a>
+	(<a href="../../data/tuh_eeg_software/nedc_eeg_resnet_decode_realtime_v1.0.0.tar.gz">ERDR: v1.0.1</a>):
+	A real-time EEG seizure detection system based on a ResNet-18
+	neural network and transfer learning. This package contains a
+	real-time decoder that is described in this
+	<a href="/publications/conference_proceedings/2021/ieee_spmb/eeg_transfer_learning/">
+	 publication</a>.
+	This is also part of our real-time demonstration system.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="s_eegr" id="s_eegr" style="text-decoration: none;">
+	 NEDC ResNet Seizure Detection System</a>
+	(<a href="../../data/tuh_eeg_software/nedc_eeg_resnet_v1.0.1.tar.gz">EEGR: v1.0.1</a>):
+	A research version of our real-time seizure detection system
+	that includes a trainer and a decoder. This package is used to
+	develop and evaluate models. This package contains a decoder
+	that is described in this
+	<a href="/publications/conference_proceedings/2021/ieee_spmb/eeg_transfer_learning/">
+	 publication</a>.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="s_eval" id="s_eval" style="text-decoration: none;">
+	 NEDC Eval EEG</a>
+	(<a href="../../data/tuh_eeg_software/nedc_eeg_eval_v6.0.0.tar.gz">EVAL v6.0.0</a>):
+	A Python-based scoring package that implements a variety
+	of standard evaluation metrics. A complete description
+	of the software can be found
+	<a href="/publications/unpublished/journals/2019/iop_jne/metrics/">
+	 here</a>.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="s_pypr" id="s_pypr" style="text-decoration: none;">
+	 NEDC PyPrint EDF</a>
+	(<a href="../../data/tuh_eeg_software/nedc_pyprint_edf_v1.0.0.tar.gz">PYPR v1.0.0</a>):
+	A Python-based tool that decodes the header and signal data
+	in an Edf file. This is not as simple as it might seem because channels
+	can be permuted and must be decoded using channel labels.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="s_medf" id="s_medf" style="text-decoration: none;">
+	 MATLAB EDF</a>
+	(<a href="https://www.mathworks.com/matlabcentral/fileexchange/31900-edfread?requestedDomain=www.mathworks.com">MEDF</a>):
+	MATLAB code that loads EEG signal data from an EDF file.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="s_edfb" id="s_edfb" style="text-decoration: none;">
+	 EDF Browser</a>
+	(<a href="https://www.teuniz.net/edfbrowser/">EDFB</a>):
+	An open-source program that can be used to view files such as 
+	EEG, EMG, ECG, etc., available for Windows and Linux. 
+       </p>
+      </li>
+
+      <li>
+       <p>
+	 <a name="s_pyed" id="s_pyed" style="text-decoration: none;">
+	  Python-based EDF</a>
+	 (<a href="http://pyedflib.readthedocs.io/en/latest/#">PYED</a>):
+	 A Python interface to EDFLib that lets you read and write
+	 EDF files (the distribution format for TUH EEG).
+       </p>
+      </li>
+     </ul>
+
+     <!-- section 3: documentation -->
+     <!--                          -->
+     <br>
+     <hr>
+     <h2>
+      <a name="docu" id="docu" style="text-decoration: none;">
+       <b>Documentation</b></a>
+     </h2>
+
+     <p>
+      We have several tutorials available to facilitate acquisition
+      of our data, including these
+
+      <a href="../../data/tutorials/">videos</a>.
+     </p>
+
+     <ul>
+      <li>
+       <p>
+	<a name="d_elec" id="d_elec" style="text-decoration: none;">
+	 Electrodes</a>
+	(<a href="/publications/reports/2020/tuh_eeg/electrodes/">ELEC</a>):
+	A document that describes how EEG signals are stored in a
+	multichannel signal file format. This document also includes
+	a description of the channel labels, which are required to 
+	properly decode the data.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="d_anno" id="d_anno" style="text-decoration: none;">
+	 Annotations:</a>
+	(<a href="/publications/reports/2020/tuh_eeg/annotations/">ANNO</a>):
+	A document that describes how we annotate seizures and store
+	the annotations in various file formats.
+       </p>
+      </li>
+
+      <li>
+       <p>
+	<a name="d_rprt" id="d_rprt" style="text-decoration: none;">
+	 Reports:</a>
+	(<a href="./query.tar.gz">RPRT</a>):
+	We no longer distribute reports with our corpora. However, we do
+	offer users the opportunity to search the anonymized reports for
+	keywords or items of interest. If you provide a simple Python script
+	that executes your search criteria, we can run it on the reports,
+	and report which files matched your search criteria.
+       </p>
+
+       <p>
+	A example script demonstrating the interface we need is
+
+	<a href="./query.tar.gz">here</a>.
+
+	This script takes as input a file containing a list of filenames,
+	and returns filenames that match your search criteria.
+       </p>
+
+       <p>
+	Our users have used this service to select subsets of our corpora
+	that meet their needs. Note, however, that searching these reports
+	is not trivial, since the reports are unstructured text. It is very
+	difficult to parse these using natural language processing tools
+	to avoid false positives when doing these kinds of searchers.
+       </p>
+
+       <p>
+        Users interested in this service should email a simple Python script
+	that does not use any non-standard libraries to
+
+	<a href="mailto:help@nedcdata.org?Subject=Python%20Script">
+	 help@nedcdata.org</a>.
+       </p>
+      </li>
+     </ul>
+
+
+     <!-- section 4: instructions -->
+     <!--                         -->
+     <br>
+     <hr>
+     <h2>
+      <a name="inst" id="inst" style="text-decoration: none;">
+       <b>Instructions</b></a>
+     </h2>
+
+     <p>
+      As of January 2026, our released corpora are now distributed using
+      ssh keys and rsync. The process for this begins with your submission
+      of the above form. Once approved, you will receive instructions on
+      how to transmit your key and access the data.
+     </p>
+
+     <p>
+      <a name="i_rsyn" id="i_rsyn" style="text-decoration: none;">Rsync</a>,
+      which is available on Linux and Mac platforms, is our
+      preferred way of downloading data. It allows you to easily keep
+      your copy of the data in sync with ours. Windows users can get
+      access to rsync by installing MobaXterm. Some
+      tips on how to install and use MobaXterm are
+
+      <a href="/projects/nedc/data/tutorials/mobaxterm/">here</a>.
+
+      Before you attempt to download an entire corpus, you should test
+      your ability to download data by executing this command:
+     </p>
+
+     <p>
+      &nbsp; &nbsp; &nbsp;
+      <b>
+       rsync -auvxL -e "ssh -i ~/.ssh/id_ed25519" \<br>
+       &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+       nedc-tuh-eeg@www.isip.piconepress.com:data/tuh_eeg/TEST&nbsp;.
+      </b>
+     </p>
+
+     <p>
+      This command must be typed on one line in your command line tool.
+     </p>
+
+     <p>
+      If for some reason this fails, change <b>"-auxvL"</b>
+      to <b>"-auxvvvL"</b>. This will generate a log file that your IT
+      support team can use to diagnose the problems with your downloads.
+     </p>
+
+     <p>
+      Note that the "-L" option in rsync instructs it to follow links.
+      All of our corpora are linked back to TUEG. It is best to always
+      use the "-L" option.
+     </p>
+
+     <p>
+      If Internet connectivity is a problem, you can send us a
+
+      <a name="i_disk" id="i_disk" style="text-decoration: none;">
+       8T USB drive</a>.
+	  
+      We will copy the data to this disk and send it to you. You
+      must arrange for postage as described below.
+      If you elect this option, you need to send
+      us a 8T USB drive and provide a UPS or FedEx account number
+      for return shipping.
+     </p>
+
+     <p>
+      Please send us a conventional USB-mounted
+      disk drive. We have had problems with other types of media
+      such as thumb drives. Any standard USB-powered USB 2.0 or 3.0 compatible
+      8T drive will work fine. Because of the time it takes to copy the
+      data, we need a drive that can maintain a stable connection, and thumb
+      drives have proven to be unreliable.
+     </p>
+
+     <p>
+      Mail the drive to:
+
+      <p>
+       &nbsp; &nbsp; &nbsp; Joseph Picone<br>
+       &nbsp; &nbsp; &nbsp; 1610 Rhawn Street<br>
+       &nbsp; &nbsp; &nbsp; Philadelphia, PA 19111<br>
+       &nbsp; &nbsp; &nbsp; Tel: 708-848-2846
+      </p>
+     </p>
+
+     <p>
+      Please
+
+      <a href="mailto:joseph.picone@gmail.com?Subject=Download%20The%20TUH%20EEG%20Corpus">
+       email us</a>
+
+      for details before shipping the drive. If you ship us a drive 
+      directly from a reseller such as Amazon, please make sure 
+      that the shipment contains information that we can use to 
+      identify you. This information should include a point of 
+      contact (POC), the name of your institution, and contact 
+      information (name, surface mail address and 
+      telephone number for the POC).
+     </p>
+
+     <p>
+      Please note that disk drives sent to international destinations
+      will often get caught in Customs for weeks. Rsync is a much
+      better option than going through your local governments.
+     </p>
+
+     <p>
+      If you are having trouble deciding what to do,
+
+      <a href="mailto:joseph.picone@gmail.com?Subject=Download%20TUH%20EEG%20Corpora">
+       email us</a>
+
+      and describe what specific resources in which you are interested.
+      We will be happy to guide you through the process.
+     </p>
+
+    </div>
+   </div>
+   <br>
+   <br>
+  </main>
+
+  <!--------------------- define the html page footer ----------------------->
+  <!--                                                                     -->
+  <footer>
+   <!----------------------------------------------------------------------------
+ file: $ISIP_WEB/templates/bootstrap/tuh_eeg/footer.shtml
+
+ revision history:
+  20180405 (LJ): restructured for bootstrap
+  20180223 (LJ): initial version
+
+ This file is the html code for the footer of each page. It creates a navbar
+ on the bottom of the page.
+
+   |      q20     |q21|q22|q23|  
+
+ where:
+ 
+   q20: navbar brand slogan
+   q21: publications link
+   q22: courses link
+   q23: projects link
+   q24: contact us link
+
+ This navbar will stay at 32px until it collapses when screen < 992px
+----------------------------------------------------------------------------->
+
+<!---------------------------------- footer --------------------------------->
+<!--                                                                       -->
+
+<!--         creates and positions the navbar             -->
+<!--                                                      -->
+<nav class="navbar-custom navbar-default navbar-secondary" role="navigation">
+ 
+ <!-- applies bootstrap style -->
+ <!--                         -->
+ <div class="container-fluid">
+   
+  <div>
+   <!-- Menu logo (Left-hand side of navigational bar) -->
+   <!--          ISIP click leads to home page         -->
+   <!--                                                -->
+   <img src="/images/general/logos/nedc/nedc_logo_transparent.png" 
+    class="logo_css pull-left">
+
+   <a class="navbar-brand" href="/projects/nedc/" 
+    style="padding-left:-10px;">
+    The Neural Engineering Data Consortium
+   </a>
+  </div>
+      
+   <!-- creates a button for links when screen is xs -->
+   <!--                                              -->
+   <button type="button" class="navbar-toggle" data-toggle="collapse" 
+    data-target="#footer">
+    <span class="icon-bar"></span>
+    <span class="icon-bar"></span>
+    <span class="icon-bar"></span>                        
+   </button>
+
+  
+  <!-- creates the links and pulls them to the right of the navbar -->
+  <!--                                                             -->
+  <div class="collapse navbar-collapse" id="footer" >
+   <ul class="nav navbar-nav pull-right" style="width:none">
+    <li>
+     <a class="footer_links" 
+      href="https://www.facebook.com/groups/nedcdata/">Social Media</a>
+    </li>
+    <li>
+     <a class="footer_links" 
+      href="mailto: help@nedcdata.org">Help</a>
+    </li>
+    <li id="contact_id">
+     <a class="footer_links p"  
+      href="/html/contact.shtml"> Contact Us</a>
+    </li>
+   </ul>
+  </div>
+ </div>
+</nav>
+
+<!-- end of file -->
+<!--             -->
+
+  </footer>
+  
+ </body>
+ <!-- end of file -->
+ <!--             -->
+</html>

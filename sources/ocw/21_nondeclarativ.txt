@@ -1,0 +1,252 @@
+MIT OpenCourseWare
+http://ocw.mit.edu
+
+
+
+
+9.01 Introduction to Neuroscience
+Fall 2007
+
+
+
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms.
+         Working memory
+• short-term memory +
+• active manipulation of information
+Wisconsin card sorting test
+
+
+
+
+      Image generated in PEBL: The Psychology Experiment
+      Building Language (http://pebl.sourceforge.net/).
+     Errors of perseveration
+• The task is switched
+  – number, shape, or color.
+• The switch is signaled only by feedback
+  on whether choices are right or wrong.
+• Lesions of prefrontal cortex
+  – subjects have trouble switching.
+Delayed-match-to-sample task
+
+
+
+       Image removed due to copyright restrictions.
+       Diagram of monkey performing delayed-match-to
+       -sample task, with a graph of results (spikes/second).
+    Persistent neural activity
+• In many brain areas, a transient
+  stimulus can cause a persistent change
+  in neural activity.
+• This is a neural correlate of short-term
+  memory.
+                                      Radial arm maze
+              • Hippocampal lesion causes working
+                memory deficit.
+              • Rats can’t seem to remember which
+                arms they have just visited.
+                                                                               Food
+
+
+
+
+                          (a) An eight-arm radial maze        (b) The path taken by a rat when   (c) A rat that's learned that only
+                                                                    all arms contain food        four arms contain food will not
+                                                                                                  visit the other unbaited arms.
+
+Figure by MIT OpenCourseWare. After Figure 24.15 in Bear, Mark F., Barry W. Connors, and Michael A. Paradiso. Neuroscience: Exploring
+the Brain. 3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007. Parts b and c adapted from Cohen and Eichenbaum, 1993.
+                  Place cells
+• Neural basis of cognitive maps?
+
+
+
+         Image removed due to copyright restrictions.
+         See Figure 24.17 in Bear, Mark F., Barry W. Connors,
+         and Michael A. Paradiso. Neuroscience: Exploring the Brain.
+         3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+Nondeclarative memory
+      Classical (Pavlovian)
+          conditioning
+• U and C: unconditioned and conditioned
+• S and R: stimulus and response
+• before conditioning: US evokes UR
+• conditioning: pairing of CS and US
+• after conditioning: CS evokes CR
+      Timing requirements
+• CS simultaneous with US
+• CS preceding US by short interval
+  – though there are exceptions
+     Instrumental (operant)
+           conditioning
+• make reward conditional on a particular
+  behavior
+• e.g. Thorndike’s puzzle box
+        Aplysia californica
+• California sea hare
+
+
+
+
+             Courtesy of Genevieve Anderson. Used with permission.
+             Photo © Genevieve Anderson.
+Gill withdrawal reflex
+
+
+
+  Images removed due to copyright restrictions.
+  See Figure 25.4 in Bear, Mark F., Barry W. Connors,
+  and Michael A. Paradiso. Neuroscience: Exploring the Brain.
+  3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+             Habituation
+• reflex: siphon touch causes gill
+  withdrawal
+• with repetition, the amplitude of the
+  response decreases
+Abdominal ganglion
+
+
+ Image removed due to copyright restrictions.
+ See Figure 25.5 in Bear, Mark F., Barry W. Connors,
+ and Michael A. Paradiso. Neuroscience: Exploring the Brain.
+ 3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+              Reflex arc
+• What part of this                                                Siphon skin
+
+
+  neural circuit
+  changes during                           Sensory neuron
+
+  habituation?
+                                                            Motor neuron L7
+
+
+
+
+                                    Gill muscle
+
+
+                      Figure by MIT OpenCourseWare. After Figure 25.6 in Bear, Mark F.,
+                      Barry W. Connors, and Michael A. Paradiso. Neuroscience: Exploring the
+                      Brain. 3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+ Decrease in efficacy of
+sensory to motor neuron
+     transmission
+          Stimulate                           Record from presynaptic neuron
+
+
+
+
+                            Vm
+
+
+Presynaptic neuron
+                            Vm
+                                             Record from postsynaptic neuron
+
+
+
+Postsynaptic neuron               1          5           10         15         20
+                                                     Stimulus number
+
+
+
+
+                      Figure by MIT OpenCourseWare. After Figure 25.7 in Bear, Mark F.,
+                      Barry W. Connors, and Michael A. Paradiso. Neuroscience: Exploring the
+                      Brain. 3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+             Sensitization
+• Pairing siphon touch with an electrical
+  shock makes the gill withdrawal larger.
+• If this pairing is repeated, the effect is
+  longer-lasting.
+• The shock may follow the touch by up
+  to 0.5 seconds.
+   Wiring diagram for
+      sensitization
+   Sensitizing
+    stimulus
+                                                         Siphon
+
+
+
+                          L29
+
+                                      Sensory
+                 Head                 neuron
+
+
+
+
+                                                Motor neuron
+
+
+
+
+                        Gill muscle
+
+
+Figure by MIT OpenCourseWare. After Figure 25.8 in Bear, Mark F.,
+Barry W. Connors, and Michael A. Paradiso. Neuroscience: Exploring the
+Brain. 3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+    Serotonergic modulation
+• shock causes L29 to release serotonin
+• presynaptic serotonin receptors activate
+  adenylyl cyclase
+• cAMP is generated and activates PKA
+• PKA phosphorylates potassium channels,
+  reducing conductance
+• the action potential becomes longer
+• more calcium enters, so there is more release
+Schaffer collateral LTP (in
+          vitro)
+
+
+
+    Diagram and pair of graphs removed due to copyright restrictions.
+  Molecular basis of memory
+• Receptor phosphorylation
+• Receptor insertion
+• Protein synthesis
+         Protein synthesis
+• Inhibitors of protein synthesis can
+  prevent memory consolidation.
+                      CREB
+            CREB-2
+  (a)
+                             No transcription                   DNA
+
+              CRE                       GENE
+
+
+
+
+ (b)         CREB-1         CREB-2
+
+
+
+              CRE                       GENE
+
+
+          Phosphorylated
+             CREB-1
+          P            P
+  (c)
+                                                Transcription
+              CRE                       GENE
+
+
+
+Figure by MIT OpenCourseWare. After Figure 25.27 in Bear, Mark F.,
+Barry W. Connors, and Michael A. Paradiso. Neuroscience: Exploring the
+Brain. 3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+In vivo imaging of dendritic
+          spines
+
+
+      Image removed due to copyright restrictions.
+      Figure 1 in Trachtenberg, J. T. et al. "Long-term
+      in Vivo Imaging of Experience-dependent Synaptic
+      Plasticity in Adult Cortex." Nature 420 (2002): 788-794.
+      doi:10.1038/nature01273.
+

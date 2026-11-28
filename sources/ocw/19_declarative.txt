@@ -1,0 +1,216 @@
+MIT OpenCourseWare
+http://ocw.mit.edu
+
+
+
+
+9.01 Introduction to Neuroscience
+Fall 2007
+
+
+
+For information about citing these materials or our Terms of Use, visit: http://ocw.mit.edu/terms.
+Declarative memory
+
+conscious, declared, explicit
+Where is declarative memory?
+
+              epilepsy
+       electrical stimulation
+               lesion
+     Temporal lobe epilepsy
+• sensations
+• feelings of familiarity or unfamiliarity
+• recollections/flashbacks
+• temporal cortex electrical stimulation
+  – causes the same effects
+  – Wilder Penfield
+• medial part of temporal lobe
+Bilateral medial temporal
+        lobectomy
+
+
+   Image removed due to copyright restrictions.
+   Diagram comparing patient H.M.'s brain with normal brain.
+   See Figure 24.8 in Bear, Mark F., Barry W. Connors, and Michael
+   A. Paradiso. Neuroscience: Exploring the Brain. 3rd ed. Baltimore,
+   MD: Lippincott Williams & Wilkins, 2007.
+                   H.M.
+• long-term memory
+  – anterograde amnesia
+  – partial retrograde amnesia
+• short-term memory intact
+• procedural memory intact
+    Short-term vs. long-term
+            memory
+• Short-term memory
+  – seconds to minutes
+• Long-term memory
+  – up to a lifetime
+• Consolidation
+  – conversion of STM to LTM
+Medial temporal lobe lesion in
+          monkeys
+• Errors in delayed non-match to sample
+  increase with time delay
+
+
+        Image removed due to copyright restrictions.
+        See Figure 24.11 in Bear, Mark F., Barry W. Connors,
+        and Michael A. Paradiso. Neuroscience: Exploring the Brain.
+        3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+Strongest effect from lesion of
+      perirhinal cortex
+
+
+          Image removed due to copyright restrictions.
+          See Figure 24.9b in Bear, Mark F., Barry W. Connors,
+          and Michael A. Paradiso. Neuroscience: Exploring the Brain.
+          3rd ed. Baltimore, MD: Lippincott Williams & Wilkins, 2007.
+
+
+
+
+• weak effect from removal of hippocampus
+  alone
+Hypothesis: long-term
+memories are stored by
+synaptic modifications
+  Hebbian synaptic plasticity
+
+
+
+
+• Neurons that fire together, wire
+  together.
+     Brain slice preparation
+• intracellular recording is easier than in
+  vivo
+• thickness: fraction of a millimeter
+• used for studying intrinsic and synaptic
+  conductances
+Synaptic plasticity experiment
+• Measure EPSP amplitude
+• Induce synaptic modification
+• Measure new EPSP amplitude
+
+
+         Image removed due to copyright restrictions.
+         See Figure 23.27a and b in Bear, Mark F., Barry W.
+         Connors, and Michael A. Paradiso. Neuroscience:
+         Exploring the Brain. 3rd ed. Baltimore, MD: Lippincott
+         Williams & Wilkins, 2007.
+ Long-term potentiation (LTP)
+• activity-dependent synaptic modification
+• lasts for tens of minutes or longer
+• induction
+  – high-frequency stimulation
+  – postsynaptic depolarization
+• found in cortex, hippocampus, etc.
+ Long-term depression (LTD)
+• Neurons that fire out of sync lose their
+  link.
+• induction: low-frequency stimulation
+Glutamate receptor subtypes
+
+                                                                     Postsynaptic dendritic spine
+                       Presynaptic axon terminal
+
+                                                   Glutamate
+
+
+ Dendrite                                                       AMPA receptor
+
+
+                                                                NMDA receptor
+    Axon
+
+                                                                Metabotropic
+                                                                glutamate
+                                                                receptor
+
+
+
+
+            Figure by MIT OpenCourseWare. After Figure 23.25 in Bear, Connors, and Paradiso.
+            Neuroscience: Exploring the Brain. 3rd ed. Baltimore, MD: Lippincott Williams &
+            Wilkins, 2007.
+         NMDA receptor
+• transmitter-gated
+• magnesium block: voltage-gated
+• permeable to calcium
+    NMDA receptor as a
+    coincidence detector
+
+       (a) Postsynaptic membrane at                   (b) Postsynaptic membrane at
+              resting potential                            depolarized potential
+
+
+
+
+   Presynaptic                                    Presynaptic
+    glutamate                         Glutamate    glutamate                      Glutamate
+     release                                        release
+                               Mg2+
+
+
+
+                                                                                    Mg2+
+
+
+
+    AMPA            NMDA                           AMPA         NMDA
+   receptor         receptor                      receptor      receptor
+                                                                           Ca2+
+              Na+                                       Na+                Na+
+
+
+
+
+Figure by MIT OpenCourseWare. After Figure 23.26 in Bear, Connors, and Paradiso.
+Neuroscience: Exploring the Brain. 3rd ed. Baltimore, MD: Lippincott Williams &
+Wilkins, 2007.
+            The evidence
+• NMDA receptor
+  – LTP is blocked by the antagonist AP5
+• Calcium
+  – chelators (such as EGTA) block LTP
+  – release of caged calcium mimics LTP
+        Morris water maze
+• swimming pool with opaque water
+• submerged platform
+• measure time for rodent to swim to
+  platform
+• learning is impaired by AP5
+      NR1 knockout mouse
+• NMDA-R has seven subunits
+• NR1 knockout is lethal.
+• Site-specific knockouts can be viable.
+  CA3 specific NR1 knockout
+• no effect on Morris water maze
+  performance
+• if visual cues are reduced, then
+  performance suffers
+    The central dogma
+             STM
+
+
+
+
+Hebbian              pattern
+plasticity         completion
+
+
+
+
+             LTM
+Hebbian plasticity creates cell
+        assemblies
+Pattern completion
+           Interference
+
+
+
+
+• How many memories can be stored?
+

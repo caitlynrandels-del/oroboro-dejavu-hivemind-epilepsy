@@ -1,0 +1,88 @@
+name,value,label,source,note
+dt,0.01,ASSUME,,model time step (s)
+rec_every,10,ASSUME,,record every 10 steps (0.1 s)
+theta_lo_hz,4.0,DIRECT,WIKI_THETA,human EEG theta band is 4-7 Hz
+theta_hi_hz,7.0,DIRECT,WIKI_THETA,
+omega_mean_hz,5.5,DERIVED,WIKI_THETA,midpoint of 4-7 Hz
+omega_sd_hz,0.75,DERIVED,WIKI_THETA,(7-4)/4 so ~95% of agents sit inside 4-7 Hz
+Kc_rad_s,7.519884823893,DERIVED,WIKI_KURAMOTO,"Kuramoto critical coupling K_c=2/(pi g(0)) for a Gaussian natural-frequency density, sd=2*pi*0.75 rad/s"
+K_loc_over_Kc,1.35,ASSUME,,within-region coupling scale; effective K = K_loc*(0.2+1.5*regional_activity)
+K_string_rad_s,1.3,ASSUME,,between-region phase pull carried by one string at base weight
+phase_noise,3.0,ASSUME,,rad/sqrt(s) phase diffusion
+tau_a,0.02,ASSUME,,activity time constant (s)
+sig_gain,8.0,ASSUME,,sigmoid slope; scaled by the Na-channel-availability knob
+sig_theta,0.5,ASSUME,,sigmoid midpoint
+E0,0.235,ASSUME,,baseline drive -> bistable low(~0.2)/high(~0.88) activity branches
+W_glu,1.9,ASSUME,"OCW_901_DECL,WIKI_NMDA",recurrent glutamatergic gain (AMPA+NMDA); glutamate is the dominant excitatory transmitter
+W_gabaA,1.0,ASSUME,"WIKI_GABAA,OCW_HST151_ANTICONV",fast GABA-A inhibition gain
+W_gabaB,0.3,ASSUME,WIKI_GABAB,slow GABA-B inhibition gain
+tau_glu,0.05,ASSUME,,s
+tau_gabaA,0.1,ASSUME,,s
+tau_gabaB,0.6,ASSUME,,s
+nmda_mg_half,0.45,ASSUME,WIKI_NMDA,Mg2+ block relieved by depolarisation: NMDA gate = sigmoid((A-0.45)/0.08)
+nmda_extra,0.25,ASSUME,WIKI_NMDA,extra recurrent gain once the NMDA gate opens (regenerative)
+agent_E_sd,0.03,ASSUME,,fixed per-agent drive heterogeneity
+agent_noise,0.16,ASSUME,,input white-noise sd
+region_ou_sd,0.06,ASSUME,,"slow regional input drift (OU, tau 0.3 s)"
+tau_z,12.0,ASSUME,CHBMIT_DUR,slow adaptation/permittivity time constant (s); chosen so ictal episodes land in the CHB-MIT seizure-duration range
+c_z,0.5,ASSUME,,adaptation gain (ends episodes)
+W_string_act,0.1,ASSUME,,activity coupling carried by one string at base weight
+ephaptic_gain,0.05,ASSUME,WIKI_EPHAPTIC,local 3D field (volume-conduction/ephaptic) coupling
+field_D,0.12,ASSUME,,field diffusion per step on the 12^3 grid
+field_decay,0.2,ASSUME,,field decay per step
+ictal_A,0.6,ASSUME,,a region is 'ictal-like' if mean A>0.6 and ...
+ictal_R,0.5,ASSUME,,... hive order R>0.55 (high activity + high synchrony)
+focus_frac_mesial,0.8,DIRECT,WIKI_TLE,80% of TLE is mesial and ~80% of temporal seizures begin mesially -> focus in ERC/HPC
+focus_shift_interictal,0.22,ASSUME,,extra drive added to ERC+HPC in the interictal-like scenario
+focus_shift_ictal,0.62,ASSUME,,extra drive added to ERC+HPC in the ictal-like scenario
+lock_plv,0.9,ASSUME,TEMPLATE_CILIA(LOCK_PLV=0.9),PLV running mean (tau 1 s) above which a string counts as phase-locked
+lock_hold_s,1.5,ASSUME,,PLV>=lock_plv sustained 1 s -> LOCKED; unlock below 0.6
+lock_boost,1.5,ASSUME,,coupling multiplier while a string is LOCKED
+snap_tension,0.42,ASSUME,,tension=(W/W0)*|A_a-A_b|; snap if >0.55 ...
+snap_hold_s,0.3,ASSUME,,... sustained 0.3 s
+snap_refractory_s,3.0,ASSUME,,a snapped string reconnects after 3 s
+ltp_eta,0.02,ASSUME,"WIKI_LTP,WIKI_HEBB,OCW_901_DECL","Hebbian rate: dW/W0=eta*ACh*NMDAgate*(A_a*A_b-0.09) per s, W/W0 bounded 0.25..4 (LTP/LTD)"
+tau_ecb,0.5,ASSUME,WIKI_ECB,"on-demand retrograde endocannabinoid, target=2*max(0,A-0.4)"
+ecb_max,0.6,ASSUME,,max presynaptic release suppression fraction
+ecb_gaba_weight,0.5,ASSUME,"WIKI_ECB,WIKI_CB1","CB1 also suppresses GABA release (DSI), at half the weight it suppresses glutamate"
+g_5ht1a,0.04,ASSUME,WIKI_5HT1A,inhibitory postsynaptic 5-HT1A drive drop per unit 5-HT1A tone (high density in cortex/hippocampus/amygdala/raphe)
+g_5ht2a,0.04,ASSUME,WIKI_5HT2A,excitatory 5-HT2A drive gain per unit 5-HT2A tone (neocortex/PFC)
+ht2a_noise,0.5,ASSUME,WIKI_PSILOCIN,cortical phase-noise multiplier per unit 5-HT2A excess (psychedelic effect is 5-HT2A-mediated)
+tau_pge2,5.0,ASSUME,"WIKI_COX,WIKI_PGE2",prostaglandin-E2 time constant (s) from COX activity
+g_pge2,0.1,ASSUME,"WIKI_PGE2,WIKI_TOOTHACHE",peripheral (tooth/sinus) sensitisation gain per unit PGE2
+ach_tone,1.0,ASSUME,"WIKI_THETA,WIKI_ACH",acetylcholine tone; scales LTP rate and familiarity encoding (atropine-sensitive theta)
+cap_density,0.55,ASSUME,,pressure capacity per agent per unit region volume
+sponge_frac,0.25,ASSUME,TEMPLATE_SPONGE,sponge capacity as a fraction of region capacity
+sponge_absorb,2.0,ASSUME,,fraction of excess pressure absorbed per s
+sponge_drain,0.15,ASSUME,,sponge drain per s
+sponge_relief,0.08,ASSUME,,drive removed per unit sponge-fill fraction (sponge quiets the region)
+pip_persist_s,0.5,ASSUME,,sponge >95% full AND excess still arriving for 0.5 s -> PIP expansion event
+pip_growth,0.04,ASSUME,,"region radius x1.04 per expansion (volume x~1.125); no hard cap, boundary grows"
+overflow_rate,3.0,ASSUME,,"controlled overflow packets per s per unit excess, routed along strings to neighbours"
+emit_rate,6.0,ASSUME,,signal packets per s per string per unit activity above 0.35
+packet_speed,2.0,ASSUME,,unit-cube lengths per s
+packet_gain,0.03,ASSUME,,drive delivered per landed+crossed packet (decays tau 0.2 s)
+p_land,0.85,ASSUME,TEMPLATE,probability an arriving packet lands on the carpet (else bounces to the sponge)
+k_cross,4.0,ASSUME,,base crossing rate on a carpet (per s)
+c_sweep,6.0,ASSUME,TEMPLATE_CILIA,sweep (clearance) rate = c_sweep*coverage*wave_order*(f/f_ref) for motile carpets
+c_hold,1.5,ASSUME,TEMPLATE_CILIA,"trap: crossing rate divided by (1+c_hold*(1-wave_order)); a disordered carpet traps, a coherent one sweeps"
+cbf_sinonasal_hz,15.0,DERIVED,WIKI_MUCOCILIARY,sinonasal/airway cilia 10-20 beats/s -> midpoint 15 Hz
+cbf_sinonasal_sd,2.5,DERIVED,WIKI_MUCOCILIARY,(20-10)/4
+cbf_ependyma_hz,36.4,DIRECT,OCALLAGHAN2012,"brain ependymal cilia 36.4 Hz (rat, 37 C) -> RODENT PROXY"
+cbf_ependyma_sd,9.0,DIRECT,SCOPULOVIC2022,mouse ependymal CBF SD 9.0 Hz -> RODENT PROXY
+cbf_vestib_hz,0.0,ASSUME,WIKI_HAIRCELL,vestibular hair bundles are sensory (non-motile): natural beat 0; they are driven by head-motion input + strings
+vestib_T1_s,0.005,DIRECT,WIKI_VESTIBULAR,cupula/semicircular-canal short time constant ~5 ms
+vestib_T2_s,20.0,DIRECT,WIKI_VESTIBULAR,cupula/semicircular-canal long time constant ~20 s
+fam_tau,0.4,ASSUME,"OCW_901_DECL,PMID11884648",perirhinal/parahippocampal familiarity signal time constant (s)
+rec_tau,0.4,ASSUME,"OCW_901_DECL,PMID17905870",hippocampal recollection signal time constant (s)
+fam_gain,1.0,ASSUME,PMID15365137,familiarity rises with ERC+PRC activity and ACh
+rec_gain,1.0,ASSUME,PMID21924679,recollection rises with HPC activity AND rhinal-hippocampal coupling (locked ERC-HPC string)
+dejavu_fam_hi,0.5,ASSUME,FRONTIERS2024,deja-vu-like event = familiarity>0.55 ...
+dejavu_mismatch,0.3,ASSUME,PMID22957231,... while (familiarity - recollection) > 0.30: 'decoupled familiarity'
+vestib_to_PIVC,0.06,ASSUME,"PMID21223979,PMID11810147",vestibular drive -> parieto-insular vestibular cortex (PIVC) region
+PIVC_to_temporal,0.05,ASSUME,"PMID25795644,PMID28109990",PIVC <-> temporal strings (vertiginous-aura coupling); EEG in epileptic vertigo is temporal 79.8%
+tooth_to_trigeminal,0.08,ASSUME,"WIKI_TRIGEMINAL,WIKI_REFERRED",tooth/pulp nociception -> trigeminal relay
+trigeminal_conv,0.05,ASSUME,"PMID30847968,WIKI_REFERRED",trigeminal convergence: referred coupling to temporal/insular regions
+sinus_to_tooth,0.05,ASSUME,WIKI_TOOTHACHE,maxillary-sinus pressure referred to upper teeth (superior alveolar nerves)
+ent_pressure_gain,1.0,ASSUME,"WIKI_BAROTRAUMA,WIKI_EUSTACHIAN",ENT cavities (sinus/middle ear) as boundary buffers: pressure pushes PIP growth when local capacity is exceeded
+vestib_drive_base,0.0,ASSUME,,head-motion drive (0 at rest)
