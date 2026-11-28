@@ -1,0 +1,26 @@
+# Raw EEG signal files — download with sources/datasets/download_open_data.sh
+# (CHB-MIT is Open Data Commons Attribution License v1.0; see sources/datasets/README.md)
+*.edf
+*.EDF
+sim/data_cache/
+
+# Python / tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Do not commit archives or accidental giant dumps
+*.zip
+*.tar
+*.tar.gz

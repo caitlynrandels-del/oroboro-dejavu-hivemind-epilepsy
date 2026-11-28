@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""All parameters of the Oroboro deja-vu / hive-mind / epilepsy / ENT-vertigo-tooth fish tank, each with a provenance label.
+LABELS: DIRECT = number taken from an open source as published; DERIVED = computed from DIRECT inputs (formula in note);
+ASSUME = modelling assumption (no source gives the number; many are direction-anchored, see note).
+Speculative architecture testbed only. No clinical claims, no medical/dosing advice. Substance 'strengths' are dimensionless
+relative modulation factors on abstract model knobs -- NOT doses and NOT clinical effects.
+Sources keyed here are expanded in sources/SOURCES.md and sources/SOURCES.csv."""
+import math, json, os
+P = {}; META = []
+def p(name, value, label, source="", note=""):
+    P[name] = value; META.append(dict(name=name, value=value, label=label, source=source, note=note)); return value
+
+# ---------------- time
+p("dt", 0.01, "ASSUME", "", "model time step (s)")
+p("rec_every", 10, "ASSUME", "", "record every 10 steps (0.1 s)")
+# ---------------- hive oscillator layer (Kuramoto in the theta band)
+p("theta_lo_hz", 4.0, "DIRECT", "WIKI_THETA", "human EEG theta band is 4-7 Hz")
+p("theta_hi_hz", 7.0, "DIRECT", "WIKI_THETA", "")
+p("omega_mean_hz", 5.5, "DERIVED", "WIKI_THETA", "midpoint of 4-7 Hz")
+p("omega_sd_hz", 0.75, "DERIVED", "WIKI_THETA", "(7-4)/4 so ~95% of agents sit inside 4-7 Hz")
+_g0 = 1.0 / (2*math.pi*0.75 * math.sqrt(2*math.pi))
+p("Kc_rad_s", 2.0/(math.pi*_g0), "DERIVED", "WIKI_KURAMOTO", "Kuramoto critical coupling K_c=2/(pi g(0)) for a Gaussian natural-frequency density, sd=2*pi*0.75 rad/s")
+p("K_loc_over_Kc", 1.35, "ASSUME", "", "within-region coupling scale; effective K = K_loc*(0.2+1.5*regional_activity)")
+p("K_string_rad_s", 1.3, "ASSUME", "", "between-region phase pull carried by one string at base weight")
+p("phase_noise", 3.0, "ASSUME", "", "rad/sqrt(s) phase diffusion")
+# ---------------- activity layer (neural-mass-like agents)
+p("tau_a", 0.02, "ASSUME", "", "activity time constant (s)")
+p("sig_gain", 8.0, "ASSUME", "", "sigmoid slope; scaled by the Na-channel-availability knob")
+p("sig_theta", 0.5, "ASSUME", "", "sigmoid midpoint")
+p("E0", 0.235, "ASSUME", "", "baseline drive -> bistable low(~0.2)/high(~0.88) activity branches")
+p("W_glu", 1.9, "ASSUME", "OCW_901_DECL,WIKI_NMDA", "recurrent glutamatergic gain (AMPA+NMDA); glutamate is the dominant excitatory transmitter")
+p("W_gabaA", 1.0, "ASSUME", "WIKI_GABAA,OCW_HST151_ANTICONV", "fast GABA-A inhibition gain")
+p("W_gabaB", 0.30, "ASSUME", "WIKI_GABAB", "slow GABA-B inhibition gain")
+p("tau_glu", 0.05, "ASSUME", "", "s"); p("tau_gabaA", 0.10, "ASSUME", "", "s"); p("tau_gabaB", 0.60, "ASSUME", "", "s")
+p("nmda_mg_half", 0.45, "ASSUME", "WIKI_NMDA", "Mg2+ block relieved by depolarisation: NMDA gate = sigmoid((A-0.45)/0.08)")
+p("nmda_extra", 0.25, "ASSUME", "WIKI_NMDA", "extra recurrent gain once the NMDA gate opens (regenerative)")
+p("agent_E_sd", 0.03, "ASSUME", "", "fixed per-agent drive heterogeneity")
+p("agent_noise", 0.16, "ASSUME", "", "input white-noise sd")
+p("region_ou_sd", 0.06, "ASSUME", "", "slow regional input drift (OU, tau 0.3 s)")
+p("tau_z", 12.0, "ASSUME", "CHBMIT_DUR", "slow adaptation/permittivity time constant (s); chosen so ictal episodes land in the CHB-MIT seizure-duration range")
+p("c_z", 0.5, "ASSUME", "", "adaptation gain (ends episodes)")
+p("W_string_act", 0.10, "ASSUME", "", "activity coupling carried by one string at base weight")
+p("ephaptic_gain", 0.05, "ASSUME", "WIKI_EPHAPTIC", "local 3D field (volume-conduction/ephaptic) coupling")
+p("field_D", 0.12, "ASSUME", "", "field diffusion per step on the 12^3 grid")
+p("field_decay", 0.20, "ASSUME", "", "field decay per step")
+p("ictal_A", 0.60, "ASSUME", "", "a region is 'ictal-like' if mean A>0.6 and ...")
+p("ictal_R", 0.5, "ASSUME", "", "... hive order R>0.55 (high activity + high synchrony)")
+p("focus_frac_mesial", 0.80, "DIRECT", "WIKI_TLE", "80% of TLE is mesial and ~80% of temporal seizures begin mesially -> focus in ERC/HPC")
+p("focus_shift_interictal", 0.22, "ASSUME", "", "extra drive added to ERC+HPC in the interictal-like scenario")
+p("focus_shift_ictal", 0.62, "ASSUME", "", "extra drive added to ERC+HPC in the ictal-like scenario")
+# ---------------- strings: lock / snap / Hebbian plasticity
+p("lock_plv", 0.90, "ASSUME", "TEMPLATE_CILIA(LOCK_PLV=0.9)", "PLV running mean (tau 1 s) above which a string counts as phase-locked")
+p("lock_hold_s", 1.5, "ASSUME", "", "PLV>=lock_plv sustained 1 s -> LOCKED; unlock below 0.6")
+p("lock_boost", 1.5, "ASSUME", "", "coupling multiplier while a string is LOCKED")
+p("snap_tension", 0.42, "ASSUME", "", "tension=(W/W0)*|A_a-A_b|; snap if >0.55 ...")
+p("snap_hold_s", 0.30, "ASSUME", "", "... sustained 0.3 s")
+p("snap_refractory_s", 3.0, "ASSUME", "", "a snapped string reconnects after 3 s")
+p("ltp_eta", 0.02, "ASSUME", "WIKI_LTP,WIKI_HEBB,OCW_901_DECL", "Hebbian rate: dW/W0=eta*ACh*NMDAgate*(A_a*A_b-0.09) per s, W/W0 bounded 0.25..4 (LTP/LTD)")
+# ---------------- chemistry layers (relative units; baseline 1.0 unless noted)
+p("tau_ecb", 0.50, "ASSUME", "WIKI_ECB", "on-demand retrograde endocannabinoid, target=2*max(0,A-0.4)")
+p("ecb_max", 0.60, "ASSUME", "", "max presynaptic release suppression fraction")
+p("ecb_gaba_weight", 0.50, "ASSUME", "WIKI_ECB,WIKI_CB1", "CB1 also suppresses GABA release (DSI), at half the weight it suppresses glutamate")
+p("g_5ht1a", 0.04, "ASSUME", "WIKI_5HT1A", "inhibitory postsynaptic 5-HT1A drive drop per unit 5-HT1A tone (high density in cortex/hippocampus/amygdala/raphe)")
+p("g_5ht2a", 0.04, "ASSUME", "WIKI_5HT2A", "excitatory 5-HT2A drive gain per unit 5-HT2A tone (neocortex/PFC)")
+p("ht2a_noise", 0.50, "ASSUME", "WIKI_PSILOCIN", "cortical phase-noise multiplier per unit 5-HT2A excess (psychedelic effect is 5-HT2A-mediated)")
+p("tau_pge2", 5.0, "ASSUME", "WIKI_COX,WIKI_PGE2", "prostaglandin-E2 time constant (s) from COX activity")
+p("g_pge2", 0.10, "ASSUME", "WIKI_PGE2,WIKI_TOOTHACHE", "peripheral (tooth/sinus) sensitisation gain per unit PGE2")
+p("ach_tone", 1.0, "ASSUME", "WIKI_THETA,WIKI_ACH", "acetylcholine tone; scales LTP rate and familiarity encoding (atropine-sensitive theta)")
+# ---------------- PIP / sponge / expandable boundary
+p("cap_density", 0.55, "ASSUME", "", "pressure capacity per agent per unit region volume")
+p("sponge_frac", 0.25, "ASSUME", "TEMPLATE_SPONGE", "sponge capacity as a fraction of region capacity")
+p("sponge_absorb", 2.0, "ASSUME", "", "fraction of excess pressure absorbed per s")
+p("sponge_drain", 0.15, "ASSUME", "", "sponge drain per s")
+p("sponge_relief", 0.08, "ASSUME", "", "drive removed per unit sponge-fill fraction (sponge quiets the region)")
+p("pip_persist_s", 0.50, "ASSUME", "", "sponge >95% full AND excess still arriving for 0.5 s -> PIP expansion event")
+p("pip_growth", 0.04, "ASSUME", "", "region radius x1.04 per expansion (volume x~1.125); no hard cap, boundary grows")
+p("overflow_rate", 3.0, "ASSUME", "", "controlled overflow packets per s per unit excess, routed along strings to neighbours")
+# ---------------- packets + carpets/cilia
+p("emit_rate", 6.0, "ASSUME", "", "signal packets per s per string per unit activity above 0.35")
+p("packet_speed", 2.0, "ASSUME", "", "unit-cube lengths per s")
+p("packet_gain", 0.03, "ASSUME", "", "drive delivered per landed+crossed packet (decays tau 0.2 s)")
+p("p_land", 0.85, "ASSUME", "TEMPLATE", "probability an arriving packet lands on the carpet (else bounces to the sponge)")
+p("k_cross", 4.0, "ASSUME", "", "base crossing rate on a carpet (per s)")
+p("c_sweep", 6.0, "ASSUME", "TEMPLATE_CILIA", "sweep (clearance) rate = c_sweep*coverage*wave_order*(f/f_ref) for motile carpets")
+p("c_hold", 1.5, "ASSUME", "TEMPLATE_CILIA", "trap: crossing rate divided by (1+c_hold*(1-wave_order)); a disordered carpet traps, a coherent one sweeps")
+p("cbf_sinonasal_hz", 15.0, "DERIVED", "WIKI_MUCOCILIARY", "sinonasal/airway cilia 10-20 beats/s -> midpoint 15 Hz")
+p("cbf_sinonasal_sd", 2.5, "DERIVED", "WIKI_MUCOCILIARY", "(20-10)/4")
+p("cbf_ependyma_hz", 36.4, "DIRECT", "OCALLAGHAN2012", "brain ependymal cilia 36.4 Hz (rat, 37 C) -> RODENT PROXY")
+p("cbf_ependyma_sd", 9.0, "DIRECT", "SCOPULOVIC2022", "mouse ependymal CBF SD 9.0 Hz -> RODENT PROXY")
+p("cbf_vestib_hz", 0.0, "ASSUME", "WIKI_HAIRCELL", "vestibular hair bundles are sensory (non-motile): natural beat 0; they are driven by head-motion input + strings")
+p("vestib_T1_s", 0.005, "DIRECT", "WIKI_VESTIBULAR", "cupula/semicircular-canal short time constant ~5 ms")
+p("vestib_T2_s", 20.0, "DIRECT", "WIKI_VESTIBULAR", "cupula/semicircular-canal long time constant ~20 s")
+# ---------------- familiarity vs recollection (deja-vu read-out)
+p("fam_tau", 0.4, "ASSUME", "OCW_901_DECL,PMID11884648", "perirhinal/parahippocampal familiarity signal time constant (s)")
+p("rec_tau", 0.4, "ASSUME", "OCW_901_DECL,PMID17905870", "hippocampal recollection signal time constant (s)")
+p("fam_gain", 1.0, "ASSUME", "PMID15365137", "familiarity rises with ERC+PRC activity and ACh")
+p("rec_gain", 1.0, "ASSUME", "PMID21924679", "recollection rises with HPC activity AND rhinal-hippocampal coupling (locked ERC-HPC string)")
+p("dejavu_fam_hi", 0.50, "ASSUME", "FRONTIERS2024", "deja-vu-like event = familiarity>0.55 ...")
+p("dejavu_mismatch", 0.30, "ASSUME", "PMID22957231", "... while (familiarity - recollection) > 0.30: 'decoupled familiarity'")
+# ---------------- peripheral coupling (vestibular / tooth / ENT), all speculative
+p("vestib_to_PIVC", 0.06, "ASSUME", "PMID21223979,PMID11810147", "vestibular drive -> parieto-insular vestibular cortex (PIVC) region")
+p("PIVC_to_temporal", 0.05, "ASSUME", "PMID25795644,PMID28109990", "PIVC <-> temporal strings (vertiginous-aura coupling); EEG in epileptic vertigo is temporal 79.8%")
+p("tooth_to_trigeminal", 0.08, "ASSUME", "WIKI_TRIGEMINAL,WIKI_REFERRED", "tooth/pulp nociception -> trigeminal relay")
+p("trigeminal_conv", 0.05, "ASSUME", "PMID30847968,WIKI_REFERRED", "trigeminal convergence: referred coupling to temporal/insular regions")
+p("sinus_to_tooth", 0.05, "ASSUME", "WIKI_TOOTHACHE", "maxillary-sinus pressure referred to upper teeth (superior alveolar nerves)")
+p("ent_pressure_gain", 1.0, "ASSUME", "WIKI_BAROTRAUMA,WIKI_EUSTACHIAN", "ENT cavities (sinus/middle ear) as boundary buffers: pressure pushes PIP growth when local capacity is exceeded")
+p("vestib_drive_base", 0.0, "ASSUME", "", "head-motion drive (0 at rest)")
+
+if __name__ == "__main__":
+    here = os.path.dirname(os.path.abspath(__file__))
+    import csv
+    with open(os.path.join(here, "..", "sim", "parameters.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["name","value","label","source","note"]); w.writeheader()
+        for m in META: w.writerow(m)
+    json.dump({m["name"]: m for m in META}, open(os.path.join(here, "..", "sim", "parameters.json"), "w"), indent=1)
+    print("params:", len(META), "direct:", sum(m["label"]=="DIRECT" for m in META),
+          "derived:", sum(m["label"]=="DERIVED" for m in META), "assume:", sum(m["label"]=="ASSUME" for m in META))
