@@ -37,7 +37,7 @@ built on the Metastasis Sim Runner's existing "fish tank" template (found on the
 - **Sponge + PIP (expandable boundary)**: when a region's pressure exceeds its capacity, a sponge soaks up the excess and overflow is
   routed to neighbours. If the sponge fills and pressure keeps coming, the **boundary grows** (the region expands) instead of
   hard-capping or failing. We call each growth a **PIP event**.
-- **Launcher**: the same `oro` process, with a job at `launcher/jobs/dejavu/main.py`.
+- **Launcher**: the same `oro` process (**current:** `launcher/oro`; **previous/backup:** `launcher/previous/oro`), with a job at `launcher/jobs/dejavu/main.py`. Both are `oro` 0.1.0 and byte-identical; current also includes `lib/gen_xcode.py` and the launcher docs. See `launcher/README.md` and `launcher/VERSIONS.md`.
 
 ## The Oroboro relational framework (Isolate → Reduce → Process → Delta Reconcile → Recombine)
 Each step: **Isolate** (freeze the tank, slice each region out), **Reduce** (summarize each region), **Process** (compute every
@@ -98,7 +98,7 @@ sim/         engine.py (the tank), metrics.py, run_v1.py, full_sweep.py, analyze
              parameters.csv / parameters.json (every parameter with its DIRECT/DERIVED/ASSUME label)
 results/     data_grounding/ (CHB-MIT R/PLV), v1/ (scenarios + substance panel + metrics_table.csv), full_sweep/
 figures/     fig1 scenarios · fig2 PIP/strings/shading · fig3 peripheral · fig4 substance heatmap · fig5 CHB-MIT grounding
-launcher/    the oro launcher + jobs/dejavu
+launcher/    current oro 0.1.0 + lib/ + jobs/dejavu; backup at launcher/previous/
 RESULTS_SUMMARY.md, README_PLAIN.md
 ```
 

@@ -12,3 +12,5 @@ python3 sim/figures.py
 
 (The PNGs are not stored in git in this initial push: they are binary assets. The
 script and all data needed to rebuild them are in the repo.)
+
+As of the 2026-11-28 launcher update (America/Denver), `gh` was still not logged in, and the GitHub connector used for text-file pushes does not accept binaries, so the PNGs remain uncommitted. Regenerate with `python3 sim/figures.py`.

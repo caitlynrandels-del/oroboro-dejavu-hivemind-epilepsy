@@ -15,3 +15,5 @@ They are not stored in this git push (binary); download them from OCW:
 
 Please attribute MIT OpenCourseWare and follow CC BY-NC-SA if you reuse these notes.
 See `ATTRIBUTION.md`.
+
+As of the 2026-11-28 launcher update (America/Denver), `gh` was still not logged in, so these PDFs were not added to the repo. Use the OCW links above.
