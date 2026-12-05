@@ -121,3 +121,8 @@ held on **all 1,024** runs (0 failures). Each mix is compared to the **additive 
   5-HT2A desynchronization and the excitability reduction compound non-linearly.
 Rankings and the full table: `results/full_sweep/interaction_rankings.json`, `interactions.csv`, `sweep_results.csv`.
 (Speculative model-internal "synergy" only — no clinical meaning, no dosing advice.)
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
